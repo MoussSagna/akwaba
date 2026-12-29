@@ -27,5 +27,7 @@ Les deux doivent passer.
 
 ## Git
 
-- Une branche par sujet, des commits courts qui disent ce qui change.
+- `dev` : la version en cours. Chaque sujet part de `dev` sur sa propre branche et y revient.
+- `prod` : la version en ligne. Elle ne reçoit que `dev`, une fois vérifiée, et jamais de commit direct.
+- Des commits courts qui disent ce qui change.
 - Ne jamais envoyer de clé ni de mot de passe : le dépôt est public.
