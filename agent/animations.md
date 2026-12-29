@@ -10,6 +10,7 @@ Pas de bibliothèque : tout est en CSS dans `app/animations.css`, avec trois pet
 | Chiffres qui comptent                                  | `CountUp`                                                           |
 | Bandeau de danses, zoom de la vidéo, photo, empreintes | Classes `marquee`, `hero-video`, `hero-content`, `parallax`, `turn` |
 | Passage d'une page à l'autre                           | Propriété `viewTransition` sur les liens                            |
+| Photo qui grandit de la carte à la fiche               | `TeacherGrid`, avec `withViewTransition` (`lib/view-transition.ts`) |
 
 L'en-tête reste fixé en haut. Il se réduit et prend un fond crème après 40 px de défilement.
 

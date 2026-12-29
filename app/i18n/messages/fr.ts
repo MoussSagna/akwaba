@@ -104,6 +104,8 @@ export const fr: Messages = {
   lineUp: {
     title: 'Le line-up',
     text: 'Les enseignants et le programme de la 4ᵉ édition, 24 et 25 octobre 2026.',
+    classes: 'Ses cours à la 4ᵉ édition',
+    close: 'Fermer la fiche',
   },
   identity: {
     title: 'L’identité Akwaba',
