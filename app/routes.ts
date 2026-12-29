@@ -5,6 +5,8 @@ import { pages, pathFor, type Page } from './i18n/paths'
 
 const files: Record<Page, string> = {
   home: 'routes/home.tsx',
+  identity: 'routes/identity.tsx',
+  editions: 'routes/editions.tsx',
   lineUp: 'routes/line-up.tsx',
 }
 

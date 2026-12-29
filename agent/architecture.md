@@ -56,7 +56,6 @@ Publier `build/client`. L'hébergeur doit servir `fr/index.html` pour `/fr`, et 
 
 ## Pas encore fait
 
-- Pages Identité et Éditions.
 - Balises `hreflang`, plan du site et image de partage : elles demandent l'adresse définitive du site.
 - Achat de pass, inscription à une newsletter.
 - Hébergement et nom de domaine.

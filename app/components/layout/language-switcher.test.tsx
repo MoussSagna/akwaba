@@ -24,6 +24,18 @@ it('garde la page courante en changeant de langue', () => {
   )
 })
 
+it("traduit l'adresse de la page", () => {
+  render(
+    <MemoryRouter initialEntries={['/fr/identite']}>
+      <LanguageSwitcher />
+    </MemoryRouter>,
+  )
+  expect(screen.getByRole('link', { name: 'Italiano' })).toHaveAttribute(
+    'href',
+    '/identita',
+  )
+})
+
 it("renvoie vers l'accueil depuis une adresse inconnue", () => {
   render(
     <MemoryRouter initialEntries={['/fr/inconnue']}>

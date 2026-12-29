@@ -2,12 +2,14 @@
 
 Tout est dans `app/content/`. Il n'y a pas d'outil d'administration pour l'instant.
 
-| Fichier        | Contenu                                     |
-| -------------- | ------------------------------------------- |
-| `teachers.ts`  | Enseignants, style de danse, photo          |
-| `programme.ts` | Jours et cours du week-end                  |
-| `passes.ts`    | Pass et tarifs à l'unité, en euros          |
-| `site.ts`      | Email, lieu, réseaux sociaux, pages légales |
+| Fichier        | Contenu                                         |
+| -------------- | ----------------------------------------------- |
+| `teachers.ts`  | Enseignants, style de danse, photo              |
+| `programme.ts` | Jours et cours du week-end                      |
+| `passes.ts`    | Pass et tarifs à l'unité, en euros              |
+| `identity.ts`  | Valeurs, fondateurs, partenaires                |
+| `editions.ts`  | 3ᵉ édition : chiffres, photos, invités ; presse |
+| `site.ts`      | Email, lieu, réseaux sociaux, pages légales     |
 
 Les données actuelles sont celles de la 4ᵉ édition (24 et 25 octobre 2026), reprises du site https://www.akwabafestival.it/. Les chiffres +120 et +400 de l'accueil concernent la 3ᵉ édition.
 

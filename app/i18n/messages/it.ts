@@ -1,6 +1,16 @@
 /** L'italien sert de modèle : les autres langues doivent avoir les mêmes clés. */
 export const it = {
   meta: {
+    identity: {
+      title: 'L’identità di Akwaba Festival',
+      description:
+        'Un progetto artistico e culturale dedicato alle danze afro. Unisce persone, culture e luoghi attraverso la danza, la musica e la condivisione.',
+    },
+    editions: {
+      title: 'Le edizioni, Akwaba Festival',
+      description:
+        'Edizione dopo edizione, Akwaba riunisce la comunità afro dance italiana intorno a danza, musica e artigianato.',
+    },
     home: {
       title: 'Akwaba Festival, danze e culture afro',
       description:
@@ -21,6 +31,8 @@ export const it = {
     closeMenu: 'Chiudi il menu',
   },
   nav: {
+    identity: 'Identità',
+    editions: 'Edizioni',
     lineUp: 'Line-up',
     programme: 'Programma',
     passes: 'Pass',
@@ -73,6 +85,28 @@ export const it = {
   lineUp: {
     title: 'La line-up',
     text: 'Gli insegnanti e il programma della 4ª edizione, 24 e 25 ottobre 2026.',
+  },
+  identity: {
+    title: 'L’identità Akwaba',
+    text: 'Un progetto artistico e culturale dedicato alle danze afro. Unisce persone, culture e luoghi attraverso la danza, la musica e la condivisione.',
+    crowdAlt:
+      'I partecipanti di Akwaba insieme, braccia alzate, nella sala del festival',
+    quote: '«L’identità non è una barriera, ma un ponte»',
+    founders: 'I fondatori',
+    teamAlt: 'Cinque persone in felpa viola al festival Akwaba',
+    teamCaption: 'Durante il festival',
+    partners: 'Partner 2026',
+    patronage:
+      'Con il patrocinio di Reggio Emilia, Cadelbosco di Sopra e Unione Terra di Mezzo.',
+  },
+  editions: {
+    title: 'Le edizioni',
+    text: 'Edizione dopo edizione, Akwaba riunisce la comunità afro dance italiana intorno a danza, musica e artigianato.',
+    third: 'La 3ª edizione',
+    guests: 'Gli insegnanti ospiti',
+    winner:
+      'Battle della domenica vinta da Arda, «The Ardaolmez», dai Paesi Bassi.',
+    press: 'Rassegna stampa',
   },
   programme: {
     title: 'Il programma',

@@ -2,6 +2,16 @@ import type { Messages } from './it'
 
 export const fr: Messages = {
   meta: {
+    identity: {
+      title: 'L’identité d’Akwaba Festival',
+      description:
+        'Un projet artistique et culturel autour des danses afro. Il réunit des personnes, des cultures et des lieux par la danse, la musique et le partage.',
+    },
+    editions: {
+      title: 'Les éditions, Akwaba Festival',
+      description:
+        'Édition après édition, Akwaba réunit la communauté afro dance d’Italie autour de la danse, de la musique et de l’artisanat.',
+    },
     home: {
       title: 'Akwaba Festival, danses et cultures afro',
       description:
@@ -22,6 +32,8 @@ export const fr: Messages = {
     closeMenu: 'Fermer le menu',
   },
   nav: {
+    identity: 'Identité',
+    editions: 'Éditions',
     lineUp: 'Line-up',
     programme: 'Programme',
     passes: 'Pass',
@@ -74,6 +86,28 @@ export const fr: Messages = {
   lineUp: {
     title: 'Le line-up',
     text: 'Les enseignants et le programme de la 4ᵉ édition, 24 et 25 octobre 2026.',
+  },
+  identity: {
+    title: 'L’identité Akwaba',
+    text: 'Un projet artistique et culturel autour des danses afro. Il réunit des personnes, des cultures et des lieux par la danse, la musique et le partage.',
+    crowdAlt:
+      'Les participants d’Akwaba réunis, bras levés, dans la salle du festival',
+    quote: '« L’identité n’est pas une barrière, mais un pont »',
+    founders: 'Les fondateurs',
+    teamAlt: 'Cinq personnes en sweats violets au festival Akwaba',
+    teamCaption: 'Pendant le festival',
+    partners: 'Partenaires 2026',
+    patronage:
+      'Avec le patronage de Reggio Emilia, de Cadelbosco di Sopra et de l’Unione Terra di Mezzo.',
+  },
+  editions: {
+    title: 'Les éditions',
+    text: 'Édition après édition, Akwaba réunit la communauté afro dance d’Italie autour de la danse, de la musique et de l’artisanat.',
+    third: 'La 3ᵉ édition',
+    guests: 'Les enseignants invités',
+    winner:
+      'Battle du dimanche remportée par Arda, « The Ardaolmez », des Pays-Bas.',
+    press: 'Revue de presse',
   },
   programme: {
     title: 'Le programme',

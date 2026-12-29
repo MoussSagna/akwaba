@@ -8,6 +8,7 @@ describe('adresses', () => {
     expect(pathFor('home', 'fr')).toBe('/fr')
     expect(pathFor('lineUp', 'it')).toBe('/line-up')
     expect(pathFor('lineUp', 'en')).toBe('/en/line-up')
+    expect(pathFor('identity', 'it')).toBe('/identita')
   })
 
   it('donne une adresse unique à chaque page dans chaque langue', () => {
@@ -20,6 +21,7 @@ describe('adresses', () => {
     expect(localeFromPath('/en/line-up/')).toBe('en')
     expect(pageFromPath('/en/line-up/')).toBe('lineUp')
     expect(pageFromPath('/fr')).toBe('home')
+    expect(pageFromPath('/fr/identite')).toBe('identity')
     expect(pageFromPath('/fr/inconnue')).toBeUndefined()
   })
 })

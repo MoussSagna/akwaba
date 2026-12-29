@@ -1,11 +1,13 @@
 import { defaultLocale, locales, type Locale } from './config'
 
-export const pages = ['home', 'lineUp'] as const
+export const pages = ['home', 'identity', 'lineUp', 'editions'] as const
 export type Page = (typeof pages)[number]
 
 /** Adresse de chaque page, sans le préfixe de langue. */
 const slugs: Record<Page, Record<Locale, string>> = {
   home: { it: '', fr: '', en: '' },
+  identity: { it: 'identita', fr: 'identite', en: 'identity' },
+  editions: { it: 'edizioni', fr: 'editions', en: 'editions' },
   lineUp: { it: 'line-up', fr: 'line-up', en: 'line-up' },
 }
 

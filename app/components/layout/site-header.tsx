@@ -21,9 +21,11 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
   const menuButton = useRef<HTMLButtonElement>(null)
   const closeMenu = () => setMenuOpen(false)
   const links = [
+    { label: t.nav.identity, to: to('identity') },
     { label: t.nav.lineUp, to: to('lineUp') },
     { label: t.nav.programme, to: `${to('lineUp')}#programme` },
     { label: t.nav.passes, to: `${to('home')}#pass` },
+    { label: t.nav.editions, to: to('editions') },
     { label: t.nav.info, to: `${to('home')}#info` },
   ]
 
@@ -45,7 +47,7 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
       </Link>
 
       <nav aria-label={t.common.mainNav} className="hidden lg:block">
-        <ul className="flex gap-10 font-condensed text-[1.0625rem] font-bold uppercase">
+        <ul className="flex gap-6 font-condensed text-[1.0625rem] font-bold uppercase xl:gap-10">
           {links.map((link) => (
             <li key={link.to}>
               <Link

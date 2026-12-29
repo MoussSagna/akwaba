@@ -21,6 +21,8 @@ Un lien qui ressemble à un bouton : `<Button asChild><Link … /></Button>`.
 - Les données viennent de `content/`, les textes de `useI18n()`. Rien en dur dans le JSX, sauf Learn, Move, Connect.
 - Classes conditionnelles avec `cn()`.
 
+`PageHeader` ouvre toutes les pages sauf l'accueil : titre `h1` et phrase d'introduction.
+
 ## Calendrier
 
 `ProgrammeCalendar` lit `content/programme.ts`. Les heures affichées, la hauteur et les colonnes se calculent seules : `placeSlots()` met côte à côte les cours qui se chevauchent.

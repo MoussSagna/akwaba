@@ -1,5 +1,6 @@
 import type { MetaFunction } from 'react-router'
 
+import { PageHeader } from '~/components/page-header'
 import { ProgrammeCalendar } from '~/components/programme/programme-calendar'
 import { teachers } from '~/content/teachers'
 import { pageMeta } from '~/i18n/page-meta'
@@ -13,11 +14,8 @@ export default function LineUp() {
 
   return (
     <>
-      <section className="gutter pt-7 pb-14">
-        <div className="mb-11 grid items-end gap-x-14 gap-y-5 lg:grid-cols-2">
-          <h1 className="title-display">{t.lineUp.title}</h1>
-          <p className="max-w-[30em] text-[1.1875rem]">{t.lineUp.text}</p>
-        </div>
+      <PageHeader title={t.lineUp.title} text={t.lineUp.text} />
+      <section className="gutter pb-14">
         <ul className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
           {teachers.map((teacher) => (
             <li key={teacher.id}>

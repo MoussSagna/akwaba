@@ -2,6 +2,16 @@ import type { Messages } from './it'
 
 export const en: Messages = {
   meta: {
+    identity: {
+      title: 'The identity of Akwaba Festival',
+      description:
+        'An artistic and cultural project built around Afro dance. It brings people, cultures and places together through dance, music and sharing.',
+    },
+    editions: {
+      title: 'The editions, Akwaba Festival',
+      description:
+        'Edition after edition, Akwaba brings Italy’s Afro dance community together around dance, music and crafts.',
+    },
     home: {
       title: 'Akwaba Festival, Afro dance and culture',
       description:
@@ -22,6 +32,8 @@ export const en: Messages = {
     closeMenu: 'Close menu',
   },
   nav: {
+    identity: 'Identity',
+    editions: 'Editions',
     lineUp: 'Line-up',
     programme: 'Programme',
     passes: 'Pass',
@@ -74,6 +86,27 @@ export const en: Messages = {
   lineUp: {
     title: 'The line-up',
     text: 'The teachers and programme of the 4th edition, 24 and 25 October 2026.',
+  },
+  identity: {
+    title: 'The Akwaba identity',
+    text: 'An artistic and cultural project built around Afro dance. It brings people, cultures and places together through dance, music and sharing.',
+    crowdAlt:
+      'Akwaba participants together with their arms raised in the festival hall',
+    quote: '“Identity is not a barrier, but a bridge”',
+    founders: 'The founders',
+    teamAlt: 'Five people in purple hoodies at the Akwaba festival',
+    teamCaption: 'During the festival',
+    partners: '2026 partners',
+    patronage:
+      'Under the patronage of Reggio Emilia, Cadelbosco di Sopra and Unione Terra di Mezzo.',
+  },
+  editions: {
+    title: 'The editions',
+    text: 'Edition after edition, Akwaba brings Italy’s Afro dance community together around dance, music and crafts.',
+    third: 'The 3rd edition',
+    guests: 'Guest teachers',
+    winner: 'Sunday battle won by Arda, “The Ardaolmez”, from the Netherlands.',
+    press: 'Press',
   },
   programme: {
     title: 'The programme',

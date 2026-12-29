@@ -2,11 +2,12 @@
 
 Italien, français, anglais. L'italien est la langue par défaut.
 
-| Langue   | Accueil | Line-up       |
-| -------- | ------- | ------------- |
-| Italien  | `/`     | `/line-up`    |
-| Français | `/fr`   | `/fr/line-up` |
-| Anglais  | `/en`   | `/en/line-up` |
+| Page     | Italien     | Français       | Anglais        |
+| -------- | ----------- | -------------- | -------------- |
+| Accueil  | `/`         | `/fr`          | `/en`          |
+| Identité | `/identita` | `/fr/identite` | `/en/identity` |
+| Line-up  | `/line-up`  | `/fr/line-up`  | `/en/line-up`  |
+| Éditions | `/edizioni` | `/fr/editions` | `/en/editions` |
 
 La langue vient toujours de l'adresse. Il n'y a ni cookie ni redirection automatique. Changer de langue garde la page.
 
