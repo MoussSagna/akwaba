@@ -42,7 +42,7 @@ export const it = {
   hero: {
     intro:
       'Il festival di danze e culture afro in provincia di Reggio Emilia. Workshop, battle, spettacoli e una comunità che crea ponti.',
-    discover: 'Scopri gli artisti',
+    discover: 'Scopri Akwaba',
     watch: 'Guarda il video',
     pause: 'Metti in pausa il video',
     play: 'Riprendi il video',
@@ -62,6 +62,24 @@ export const it = {
     move: 'Sessioni per praticare, esplorare e crescere.',
     connect: 'Incontri, scambi e una rete internazionale.',
     perform: 'Palchi, battle e showcase per vibrare insieme.',
+  },
+  teaser: {
+    text: 'Azonto, coupé décalé, kuduro, amapiano, danze tradizionali: 14 insegnanti ospiti nel 2026.',
+    imageAlt:
+      'Iyobi, insegnante di afrofusion, sguardo di lato, cappotto rosso',
+    link: 'Scopri gli artisti',
+  },
+  nextEvent: {
+    title: 'Prossimo appuntamento',
+    edition: 'Akwaba, 5ª edizione',
+    text: 'La 4ª edizione si è tenuta il 24 e 25 ottobre 2026 a Cadelbosco di Sopra.',
+    date: 'Date in arrivo',
+    notify: 'Avvisami',
+  },
+  community: {
+    title: 'Una comunità senza confini',
+    text: 'Akwaba riunisce una comunità internazionale di danzatori, artisti, creativi e appassionati intorno a una stessa energia: la cultura in movimento.',
+    places: ['Africa', 'Europa', 'Americhe', 'Caraibi', 'E oltre'],
   },
   passes: {
     title: 'I pass',

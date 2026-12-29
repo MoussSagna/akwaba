@@ -43,7 +43,7 @@ export const fr: Messages = {
   hero: {
     intro:
       'Le festival de danses et cultures afro de la province de Reggio Emilia, en Italie. Des workshops, des battles, des spectacles et une communauté qui crée des ponts.',
-    discover: 'Découvrir les artistes',
+    discover: 'Découvrir Akwaba',
     watch: 'Voir la vidéo',
     pause: 'Mettre la vidéo en pause',
     play: 'Relancer la vidéo',
@@ -63,6 +63,23 @@ export const fr: Messages = {
     move: 'Des sessions pour pratiquer, explorer et progresser.',
     connect: 'Des rencontres, des échanges et un réseau international.',
     perform: 'Des scènes, des battles et des showcases pour vibrer ensemble.',
+  },
+  teaser: {
+    text: 'Azonto, coupé-décalé, kuduro, amapiano, danses traditionnelles : 14 enseignants étaient invités en 2026.',
+    imageAlt: 'Iyobi, enseignante d’afrofusion, regard de côté, manteau rouge',
+    link: 'Découvrir les artistes',
+  },
+  nextEvent: {
+    title: 'Prochain rendez-vous',
+    edition: 'Akwaba, 5ᵉ édition',
+    text: 'La 4ᵉ édition s’est tenue les 24 et 25 octobre 2026 à Cadelbosco di Sopra.',
+    date: 'Date à venir',
+    notify: 'Être informé',
+  },
+  community: {
+    title: 'Une communauté sans frontières',
+    text: 'Akwaba rassemble une communauté internationale de danseurs, d’artistes, de créatifs et de passionnés autour d’une même énergie : la culture en mouvement.',
+    places: ['Afrique', 'Europe', 'Amériques', 'Caraïbes', 'Et au-delà'],
   },
   passes: {
     title: 'Les pass',

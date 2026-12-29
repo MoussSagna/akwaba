@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from '@testing-library/react'
+import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router'
 import { expect, it } from 'vitest'
@@ -20,3 +20,19 @@ it.each(['Programme', 'English'])(
     await waitFor(() => expect(menu).not.toBeInTheDocument())
   },
 )
+
+it('prend un fond quand on défile', () => {
+  render(
+    <MemoryRouter initialEntries={['/fr']}>
+      <SiteHeader overlay />
+    </MemoryRouter>,
+  )
+  const header = screen.getByRole('banner')
+  expect(header).toHaveAttribute('data-scrolled', 'false')
+  window.scrollY = 300
+  fireEvent.scroll(window)
+  expect(header).toHaveAttribute('data-scrolled', 'true')
+  window.scrollY = 0
+  fireEvent.scroll(window)
+  expect(header).toHaveAttribute('data-scrolled', 'false')
+})

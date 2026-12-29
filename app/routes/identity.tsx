@@ -15,7 +15,7 @@ export default function Identity() {
   return (
     <>
       <PageHeader title={t.identity.title} text={t.identity.text} />
-      <div className="gutter pb-12">
+      <div className="rise gutter pb-12" style={{ '--step': 3 }}>
         <img
           src="/images/crowd.jpg"
           alt={t.identity.crowdAlt}
@@ -30,7 +30,10 @@ export default function Identity() {
         <SectionTitle id="values-title" className="max-w-4xl">
           {t.identity.quote}
         </SectionTitle>
-        <ul className="mt-8 grid gap-x-12 gap-y-7 md:grid-cols-3">
+        <ul
+          data-reveal="list"
+          className="mt-8 grid gap-x-12 gap-y-7 md:grid-cols-3"
+        >
           {values.map((value) => (
             <li key={value.id}>
               <h3 className="mb-2 font-condensed text-[2.125rem] leading-none font-bold text-flame-bright uppercase">
@@ -50,7 +53,7 @@ export default function Identity() {
           <SectionTitle id="founders-title">{t.identity.founders}</SectionTitle>
           <NameList names={founders} className="sm:grid-cols-2" />
         </div>
-        <figure>
+        <figure data-reveal>
           <img
             src="/images/team.jpg"
             alt={t.identity.teamAlt}
@@ -83,7 +86,7 @@ function NameList({
   className: string
 }) {
   return (
-    <ul className={`mt-5 grid gap-x-6 ${className}`}>
+    <ul data-reveal="list" className={`mt-5 grid gap-x-6 ${className}`}>
       {names.map((name) => (
         <li
           key={name}

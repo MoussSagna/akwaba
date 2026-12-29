@@ -9,12 +9,15 @@ export function PracticalInfo() {
     <section
       id="info"
       aria-labelledby="info-title"
-      className="grid gap-x-12 gap-y-7 gutter py-12 lg:grid-cols-[1fr_2fr]"
+      className="grid gap-x-12 gap-y-7 bg-sand gutter py-12 lg:grid-cols-[1fr_2fr]"
     >
-      <SectionTitle id="info-title" number="04">
+      <SectionTitle id="info-title" number="07">
         {t.info.title}
       </SectionTitle>
-      <dl className="grid gap-6 sm:grid-cols-2 [&_dt]:font-condensed [&_dt]:text-lg [&_dt]:font-bold [&_dt]:uppercase">
+      <dl
+        data-reveal="list"
+        className="grid gap-6 sm:grid-cols-2 [&_dt]:font-condensed [&_dt]:text-lg [&_dt]:font-bold [&_dt]:uppercase"
+      >
         <div>
           <dt>{t.info.levelLabel}</dt>
           <dd>{t.info.level}</dd>

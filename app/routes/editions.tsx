@@ -28,7 +28,10 @@ export default function Editions() {
             </div>
           ))}
         </dl>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ul
+          data-reveal="list"
+          className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+        >
           {thirdEdition.photos.map((photo) => (
             <li key={photo.src}>
               <img
@@ -47,7 +50,10 @@ export default function Editions() {
         className="bg-plum gutter py-12 text-cream"
       >
         <SectionTitle id="guests-title">{t.editions.guests}</SectionTitle>
-        <ul className="mt-6 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-5">
+        <ul
+          data-reveal="list"
+          className="mt-6 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-5"
+        >
           {thirdEdition.guests.map((guest) => (
             <li key={guest.name} className="border-t border-plum-line py-4">
               <h3 className="font-condensed text-2xl leading-tight font-bold">
@@ -62,7 +68,7 @@ export default function Editions() {
 
       <section aria-labelledby="press-title" className="bg-sand gutter py-12">
         <SectionTitle id="press-title">{t.editions.press}</SectionTitle>
-        <ul className="mt-6">
+        <ul data-reveal="list" className="mt-6">
           {press.map((article) => (
             <li key={article.url} className="border-t-2 border-plum py-4">
               <a

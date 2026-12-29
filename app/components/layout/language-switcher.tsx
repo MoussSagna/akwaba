@@ -28,6 +28,7 @@ export function LanguageSwitcher({
         <Link
           key={code}
           to={pathFor(page, code)}
+          viewTransition
           onClick={onNavigate}
           lang={code}
           hrefLang={code}
