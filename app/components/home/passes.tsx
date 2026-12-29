@@ -1,7 +1,11 @@
 import { SectionTitle } from '~/components/section-title'
 import { passes, singlePrices } from '~/content/passes'
+import { photos } from '~/content/photos'
 import { useI18n } from '~/i18n/use-i18n'
 import { formatPrice, formatPriceChoice } from '~/lib/format'
+
+/** Une photo d'ambiance par pass, dans l'ordre de `passes`. */
+const images = [photos.gym, photos['yellow-hat'], photos.crew]
 
 export function Passes() {
   const { locale, t } = useI18n()
@@ -21,11 +25,19 @@ export function Passes() {
         </p>
       </div>
       <ul data-reveal="list" className="grid gap-4 md:grid-cols-3">
-        {passes.map((pass) => (
+        {passes.map((pass, index) => (
           <li
             key={pass.id}
-            className="flex flex-col gap-1.5 rounded-lg bg-card p-6 first:bg-plum first:text-cream"
+            className="group flex flex-col gap-1.5 overflow-hidden rounded-lg bg-card p-6 first:bg-plum first:text-cream"
           >
+            <div className="-mx-6 -mt-6 mb-4 h-48 overflow-hidden">
+              <img
+                src={images[index]?.src}
+                alt=""
+                loading="lazy"
+                className="size-full object-cover object-[50%_35%] transition-transform duration-700 ease-out motion-safe:group-hover:scale-105"
+              />
+            </div>
             <h3 className="font-condensed text-2xl font-bold uppercase">
               {pass.name[locale]}
             </h3>

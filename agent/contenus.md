@@ -34,6 +34,10 @@ Le calendrier place le cours tout seul. Un identifiant d'enseignant inconnu est 
 
 Photo dans `public/images/teachers/`, au format 4:5, moins de 150 Ko, puis une ligne dans `teachers.ts` et sa biographie en trois langues dans `teacher-bios.ts`. `instagram` est facultatif : ne mettre qu'un compte confirmé par le festival ou l'enseignant.
 
+## Ajouter une photo
+
+Fichier WebP de 1000 px au plus dans `public/images/festival/`, puis une ligne dans `photos.ts` avec sa description en trois langues. L'utiliser ensuite dans une page, dans `PhotoGrid` (mur de photos) ou dans `PhotoBand` (bande qui avance avec le défilement). La galerie de la 3ᵉ édition ne contient que des photos publiées sous cette édition.
+
 ## Passer à la 5ᵉ édition
 
 Mettre à jour `programme.ts`, `teachers.ts` et `passes.ts`, puis chercher « 2026 », « 4ª » et « 5ª » dans `app/i18n/messages/`.
