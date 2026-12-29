@@ -69,7 +69,10 @@ export function ProgrammeCalendar() {
                 style={{ height: `${(lastHour - firstHour) * HOUR_REM}rem` }}
               >
                 <HourLines />
-                <ol className="absolute inset-y-0 right-0 left-13">
+                <ol
+                  data-reveal="list"
+                  className="absolute inset-y-0 right-0 left-13"
+                >
                   {placeSlots(sessions.filter((s) => s.day === day.id)).map(
                     (placed) => (
                       <SessionCard key={placed.slot.id} placed={placed} />

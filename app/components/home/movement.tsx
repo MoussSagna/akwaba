@@ -1,3 +1,4 @@
+import { CountUp } from '~/components/motion/count-up'
 import { SectionTitle } from '~/components/section-title'
 import { teachers } from '~/content/teachers'
 import { useI18n } from '~/i18n/use-i18n'
@@ -5,9 +6,9 @@ import { useI18n } from '~/i18n/use-i18n'
 export function Movement() {
   const { t } = useI18n()
   const stats = [
-    { value: '+120', label: t.movement.participants },
-    { value: '+400', label: t.movement.audience },
-    { value: String(teachers.length), label: t.movement.teachers },
+    { value: 120, prefix: '+', label: t.movement.participants },
+    { value: 400, prefix: '+', label: t.movement.audience },
+    { value: teachers.length, label: t.movement.teachers },
   ]
 
   return (
@@ -18,8 +19,10 @@ export function Movement() {
       <SectionTitle id="movement-title" number="01">
         {t.movement.title}
       </SectionTitle>
-      <p className="max-w-[34em] text-lg">{t.movement.text}</p>
-      <div>
+      <p data-reveal className="max-w-[34em] text-lg">
+        {t.movement.text}
+      </p>
+      <div data-reveal>
         <dl className="grid max-w-xl grid-cols-3 divide-x divide-input">
           {stats.map((stat) => (
             <div
@@ -28,7 +31,7 @@ export function Movement() {
             >
               <dt className="text-sm leading-tight uppercase">{stat.label}</dt>
               <dd className="text-4xl leading-none sm:text-[2.75rem]">
-                {stat.value}
+                <CountUp value={stat.value} prefix={stat.prefix} />
               </dd>
             </div>
           ))}

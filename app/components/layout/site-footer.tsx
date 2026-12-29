@@ -26,7 +26,7 @@ export function SiteFooter() {
         <img
           src="/images/fingerprint-arcs.svg"
           alt=""
-          className="absolute bottom-0 left-0 hidden w-45 -scale-x-100 xl:block"
+          className="turn absolute bottom-0 left-0 hidden w-45 origin-bottom-left -scale-x-100 xl:block"
         />
         <h2
           id="contact-title"

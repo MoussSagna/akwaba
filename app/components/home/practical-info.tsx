@@ -14,7 +14,10 @@ export function PracticalInfo() {
       <SectionTitle id="info-title" number="07">
         {t.info.title}
       </SectionTitle>
-      <dl className="grid gap-6 sm:grid-cols-2 [&_dt]:font-condensed [&_dt]:text-lg [&_dt]:font-bold [&_dt]:uppercase">
+      <dl
+        data-reveal="list"
+        className="grid gap-6 sm:grid-cols-2 [&_dt]:font-condensed [&_dt]:text-lg [&_dt]:font-bold [&_dt]:uppercase"
+      >
         <div>
           <dt>{t.info.levelLabel}</dt>
           <dd>{t.info.level}</dd>

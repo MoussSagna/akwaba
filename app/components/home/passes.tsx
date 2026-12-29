@@ -16,9 +16,11 @@ export function Passes() {
         <SectionTitle id="pass-title" number="05">
           {t.passes.title}
         </SectionTitle>
-        <p className="max-w-[34em] text-lg">{t.passes.text}</p>
+        <p data-reveal className="max-w-[34em] text-lg">
+          {t.passes.text}
+        </p>
       </div>
-      <ul className="grid gap-4 md:grid-cols-3">
+      <ul data-reveal="list" className="grid gap-4 md:grid-cols-3">
         {passes.map((pass) => (
           <li
             key={pass.id}
@@ -35,7 +37,7 @@ export function Passes() {
           </li>
         ))}
       </ul>
-      <dl className="mt-6 grid gap-x-10 md:grid-cols-3">
+      <dl data-reveal className="mt-6 grid gap-x-10 md:grid-cols-3">
         {singlePrices.map((item) => (
           <div
             key={item.id}

@@ -15,19 +15,24 @@ export function Experience() {
         <SectionTitle id="experience-title" number="02" onDark>
           {t.experience.title}
         </SectionTitle>
-        <p className="max-w-[34em] text-lg">{t.experience.text}</p>
+        <p data-reveal className="max-w-[34em] text-lg">
+          {t.experience.text}
+        </p>
       </div>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <ul
+        data-reveal="list"
+        className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+      >
         {pillars.map((pillar) => (
           <li
             key={pillar}
-            className="relative flex aspect-[1/1.08] items-end overflow-hidden rounded-lg"
+            className="group relative flex aspect-[1/1.08] items-end overflow-hidden rounded-lg"
           >
             <img
               src={`/images/${pillar}.jpg`}
               alt=""
               loading="lazy"
-              className="absolute inset-0 size-full object-cover"
+              className="absolute inset-0 size-full object-cover transition-transform duration-700 ease-out motion-safe:group-hover:scale-108"
             />
             <div
               aria-hidden="true"

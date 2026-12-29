@@ -15,13 +15,13 @@ export function NextEvent() {
       <img
         src="/images/fingerprint-arcs.svg"
         alt=""
-        className="absolute right-0 bottom-0 hidden w-58 opacity-50 lg:block"
+        className="turn absolute right-0 bottom-0 hidden w-58 origin-bottom-right opacity-50 lg:block"
       />
       <div className="relative grid items-center gap-x-12 gap-y-6 xl:grid-cols-[1.3fr_1.3fr_0.8fr]">
         <SectionTitle id="next-event-title" number="04" onDark>
           {t.nextEvent.title}
         </SectionTitle>
-        <div>
+        <div data-reveal>
           <h3 className="mb-2 font-condensed text-3xl leading-tight font-bold tracking-wider uppercase">
             {t.nextEvent.edition}
           </h3>

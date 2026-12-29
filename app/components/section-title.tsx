@@ -17,7 +17,7 @@ export function SectionTitle({
   children: ReactNode
 }) {
   return (
-    <div className={className}>
+    <div data-reveal className={className}>
       {number && (
         <p
           aria-hidden="true"

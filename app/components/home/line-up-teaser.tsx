@@ -17,11 +17,16 @@ export function LineUpTeaser() {
         <SectionTitle id="teaser-title" number="03">
           {t.lineUp.title}
         </SectionTitle>
-        <p className="mt-3.5 mb-5 max-w-[24em] text-lg">{t.teaser.text}</p>
+        <p data-reveal className="mt-3.5 mb-5 max-w-[24em] text-lg">
+          {t.teaser.text}
+        </p>
         <Button asChild size="lg" variant="outline">
-          <Link to={to('lineUp')}>
+          <Link to={to('lineUp')} viewTransition>
             {t.teaser.link}
-            <ArrowRightIcon aria-hidden="true" />
+            <ArrowRightIcon
+              aria-hidden="true"
+              className="transition-transform group-hover/button:translate-x-1"
+            />
           </Link>
         </Button>
       </div>
@@ -30,7 +35,7 @@ export function LineUpTeaser() {
           src="/images/line-up.jpg"
           alt={t.teaser.imageAlt}
           loading="lazy"
-          className="absolute inset-0 size-full object-cover object-[50%_42%] lg:mask-l-from-78%"
+          className="parallax absolute inset-0 size-full object-cover object-[50%_42%] lg:mask-l-from-78%"
         />
       </div>
     </section>

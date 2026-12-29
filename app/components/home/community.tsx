@@ -12,15 +12,17 @@ export function Community() {
       <SectionTitle id="community-title" number="06">
         {t.community.title}
       </SectionTitle>
-      <p className="max-w-[34em] text-lg">{t.community.text}</p>
-      <div className="flex items-center gap-7 xl:justify-center">
+      <p data-reveal className="max-w-[34em] text-lg">
+        {t.community.text}
+      </p>
+      <div data-reveal className="flex items-center gap-7 xl:justify-center">
         <img
           src="/images/africa-fingerprint.svg"
           alt=""
           width={688}
           height={776}
           loading="lazy"
-          className="h-auto w-30"
+          className="turn h-auto w-30"
         />
         <ul className="border-l border-input pl-7 font-condensed font-semibold tracking-widest uppercase">
           {t.community.places.map((place) => (
