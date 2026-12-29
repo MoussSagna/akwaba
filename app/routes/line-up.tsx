@@ -16,15 +16,20 @@ export default function LineUp() {
     <>
       <PageHeader title={t.lineUp.title} text={t.lineUp.text} />
       <section className="gutter pb-14">
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7">
+        <ul
+          data-reveal="list"
+          className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7"
+        >
           {teachers.map((teacher) => (
-            <li key={teacher.id}>
-              <img
-                src={teacher.photo}
-                alt=""
-                loading="lazy"
-                className="aspect-4/5 w-full rounded-lg object-cover object-[50%_30%]"
-              />
+            <li key={teacher.id} className="group">
+              <div className="aspect-4/5 overflow-hidden rounded-lg">
+                <img
+                  src={teacher.photo}
+                  alt=""
+                  loading="lazy"
+                  className="size-full object-cover object-[50%_30%] transition-transform duration-700 ease-out motion-safe:group-hover:scale-108"
+                />
+              </div>
               <h2 className="mt-3 font-condensed text-2xl leading-tight font-bold">
                 {teacher.name}
               </h2>

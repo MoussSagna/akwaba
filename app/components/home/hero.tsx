@@ -47,7 +47,7 @@ export function Hero() {
         tabIndex={-1}
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
-        className="absolute inset-0 size-full object-cover"
+        className="hero-video absolute inset-0 size-full object-cover"
       >
         <source
           src="/video/hero-portrait.mp4"
@@ -61,21 +61,36 @@ export function Hero() {
         className="absolute inset-0 bg-linear-to-b from-night/72 via-night/45 to-night/92"
       />
 
-      <div className="relative flex w-full flex-col gap-6 gutter pt-40 pb-9">
-        <h1 className="title-display">
+      <div className="hero-content relative flex w-full flex-col gap-6 gutter pt-40 pb-9">
+        <h1 className="w-fit title-display">
           <span className="sr-only">{site.name}. </span>
-          Learn
-          <br />
-          Move
-          <br />
-          Connect
+          {['Learn', 'Move', 'Connect'].map((word, step) => (
+            <span key={word} className="hero-line" style={{ '--step': step }}>
+              <span>{word} </span>
+            </span>
+          ))}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 180 22"
+            className="hero-stroke mt-0.5 ml-[22%] w-[38%] fill-flame"
+          >
+            <path d="M2 18Q90-4 178 6Q176 14 164 14Q80 8 2 18Z" />
+          </svg>
         </h1>
-        <p className="max-w-[25em] text-xl">{t.hero.intro}</p>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-3.5 pr-16">
+        <p className="rise max-w-[25em] text-xl" style={{ '--step': 4 }}>
+          {t.hero.intro}
+        </p>
+        <div
+          className="rise flex flex-wrap items-center gap-x-6 gap-y-3.5 pr-16"
+          style={{ '--step': 5 }}
+        >
           <Button asChild size="lg">
-            <Link to={to('lineUp')}>
+            <Link to={to('identity')} viewTransition>
               {t.hero.discover}
-              <ArrowRightIcon aria-hidden="true" />
+              <ArrowRightIcon
+                aria-hidden="true"
+                className="transition-transform group-hover/button:translate-x-1"
+              />
             </Link>
           </Button>
           <Button asChild size="lg" variant="ghost" className="px-3">
