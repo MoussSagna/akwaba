@@ -101,6 +101,32 @@
     }
   }
 
+  /* Fiche d'un enseignant : la photo grandit depuis sa carte */
+  .teacher-rise {
+    animation: rise 0.7s var(--ease-out-strong) both;
+    animation-delay: calc(0.2s + var(--step, 0) * 0.07s);
+  }
+  ::view-transition-group(teacher-overlay) {
+    z-index: 1;
+  }
+  ::view-transition-group(teacher-card) {
+    z-index: 2;
+  }
+  ::view-transition-group(teacher-photo) {
+    z-index: 3;
+    animation-duration: 0.6s;
+    animation-timing-function: var(--ease-out-strong);
+  }
+  ::view-transition-old(teacher-photo),
+  ::view-transition-new(teacher-photo) {
+    height: 100%;
+    object-fit: cover;
+    overflow: clip;
+  }
+  ::view-transition-new(teacher-card) {
+    animation: rise 0.6s var(--ease-out-strong) both;
+  }
+
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation-duration: 0.35s;

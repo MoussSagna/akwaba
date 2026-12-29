@@ -2,14 +2,15 @@
 
 Tout est dans `app/content/`. Il n'y a pas d'outil d'administration pour l'instant.
 
-| Fichier        | Contenu                                         |
-| -------------- | ----------------------------------------------- |
-| `teachers.ts`  | Enseignants, style de danse, photo              |
-| `programme.ts` | Jours et cours du week-end                      |
-| `passes.ts`    | Pass et tarifs à l'unité, en euros              |
-| `identity.ts`  | Valeurs, fondateurs, partenaires                |
-| `editions.ts`  | 3ᵉ édition : chiffres, photos, invités ; presse |
-| `site.ts`      | Email, lieu, réseaux sociaux, pages légales     |
+| Fichier           | Contenu                                         |
+| ----------------- | ----------------------------------------------- |
+| `teachers.ts`     | Enseignants, style de danse, photo              |
+| `teacher-bios.ts` | Biographies des enseignants                     |
+| `programme.ts`    | Jours et cours du week-end                      |
+| `passes.ts`       | Pass et tarifs à l'unité, en euros              |
+| `identity.ts`     | Valeurs, fondateurs, partenaires                |
+| `editions.ts`     | 3ᵉ édition : chiffres, photos, invités ; presse |
+| `site.ts`         | Email, lieu, réseaux sociaux, pages légales     |
 
 Les données actuelles sont celles de la 4ᵉ édition (24 et 25 octobre 2026), reprises du site https://www.akwabafestival.it/. Les chiffres +120 et +400 de l'accueil concernent la 3ᵉ édition.
 
@@ -31,7 +32,7 @@ Le calendrier place le cours tout seul. Un identifiant d'enseignant inconnu est 
 
 ## Ajouter un enseignant
 
-Photo dans `public/images/teachers/`, au format 4:5, moins de 150 Ko, puis une ligne dans `teachers.ts`.
+Photo dans `public/images/teachers/`, au format 4:5, moins de 150 Ko, puis une ligne dans `teachers.ts` et sa biographie en trois langues dans `teacher-bios.ts`. `instagram` est facultatif : ne mettre qu'un compte confirmé par le festival ou l'enseignant.
 
 ## Passer à la 5ᵉ édition
 
