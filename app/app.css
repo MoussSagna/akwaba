@@ -1,0 +1,110 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/figtree/index.css';
+@import '@fontsource/barlow-semi-condensed/600.css';
+@import '@fontsource/barlow-semi-condensed/700.css';
+
+/* Palette Akwaba. Voir agent/design.md avant d'ajouter une couleur. */
+:root {
+  --cream: #f9f1e7;
+  --sand: #f4e5d5;
+  --plum: #38132c;
+  --plum-line: #6a4159;
+  --night: #1f0a19;
+  --flame: #cc4310;
+  --flame-bright: #f26a34;
+  --peach: #ffb089;
+
+  /* Rôles attendus par shadcn */
+  --background: var(--cream);
+  --foreground: var(--plum);
+  --card: #ffffff;
+  --card-foreground: var(--plum);
+  --popover: var(--cream);
+  --popover-foreground: var(--plum);
+  --primary: var(--flame);
+  --primary-foreground: #ffffff;
+  --secondary: var(--plum);
+  --secondary-foreground: var(--cream);
+  --muted: var(--sand);
+  --muted-foreground: #6b4a5e;
+  --accent: var(--sand);
+  --accent-foreground: var(--plum);
+  --destructive: #b3261e;
+  --border: #cdb8b0;
+  --input: #a88f9b;
+  --ring: var(--flame-bright);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-sand: var(--sand);
+  --color-plum: var(--plum);
+  --color-plum-line: var(--plum-line);
+  --color-night: var(--night);
+  --color-flame: var(--flame);
+  --color-flame-bright: var(--flame-bright);
+  --color-peach: var(--peach);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --font-condensed:
+    'Barlow Semi Condensed', 'Arial Narrow', system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth motion-reduce:scroll-auto;
+  }
+  body {
+    @apply bg-background font-sans text-[1.0625rem] leading-normal text-foreground antialiased;
+  }
+}
+
+/* Marges latérales communes à toutes les sections */
+@utility gutter {
+  padding-inline: clamp(1.25rem, 5vw, 4.75rem);
+}
+
+/* Titres : très gras, serrés, en capitales */
+@utility title-display {
+  font-size: clamp(2.875rem, 6.2vw, 5.75rem);
+  font-weight: 900;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+@utility title-section {
+  font-size: clamp(2.125rem, 3.7vw, 3.25rem);
+  font-weight: 900;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}

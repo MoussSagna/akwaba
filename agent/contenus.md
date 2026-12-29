@@ -1,0 +1,40 @@
+# Contenus
+
+Tout est dans `app/content/`. Il n'y a pas d'outil d'administration pour l'instant.
+
+| Fichier        | Contenu                                     |
+| -------------- | ------------------------------------------- |
+| `teachers.ts`  | Enseignants, style de danse, photo          |
+| `programme.ts` | Jours et cours du week-end                  |
+| `passes.ts`    | Pass et tarifs à l'unité, en euros          |
+| `site.ts`      | Email, lieu, réseaux sociaux, pages légales |
+
+Les données actuelles sont celles de la 4ᵉ édition (24 et 25 octobre 2026), reprises du site https://www.akwabafestival.it/. Les chiffres +120 et +400 de l'accueil concernent la 3ᵉ édition.
+
+## Ajouter un cours
+
+```ts
+{
+  id: 'kuduro',
+  day: 'sunday',
+  start: '10:30',
+  end: '12:00',
+  kind: 'class', // ou 'beginners', 'party'
+  title: styles.kuduro,
+  teachers: ['miguel'],
+}
+```
+
+Le calendrier place le cours tout seul. Un identifiant d'enseignant inconnu est refusé par `npm run typecheck`.
+
+## Ajouter un enseignant
+
+Photo dans `public/images/teachers/`, au format 4:5, moins de 150 Ko, puis une ligne dans `teachers.ts`.
+
+## Passer à la 5ᵉ édition
+
+Mettre à jour `programme.ts`, `teachers.ts` et `passes.ts`, puis chercher « 2026 », « 4ª » et « 5ª » dans `app/i18n/messages/`.
+
+## Droits
+
+Photos, vidéo et logo viennent du site actuel du festival. L'accord du festival et des photographes est à confirmer avant la mise en ligne. Ne pas inventer de date, de tarif ou de chiffre : laisser le texte « à venir ».

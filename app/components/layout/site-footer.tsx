@@ -1,0 +1,79 @@
+import { Button } from '~/components/ui/button'
+import { site } from '~/content/site'
+import { useI18n } from '~/i18n/use-i18n'
+
+const social = [
+  { label: 'Instagram', href: site.social.instagram },
+  { label: 'YouTube', href: site.social.youtube },
+  { label: 'Facebook', href: site.social.facebook },
+]
+
+export function SiteFooter() {
+  const { t } = useI18n()
+  const legal = [
+    { label: t.footer.privacy, href: site.legal.privacy },
+    { label: t.footer.cookies, href: site.legal.cookies },
+    { label: t.footer.terms, href: site.legal.terms },
+  ]
+
+  return (
+    <footer>
+      <section
+        id="contact"
+        aria-labelledby="contact-title"
+        className="flex flex-wrap items-center gap-x-12 gap-y-5 bg-plum gutter py-10 text-cream"
+      >
+        <h2
+          id="contact-title"
+          className="font-condensed text-4xl leading-none font-bold uppercase"
+        >
+          {t.contact.title}
+        </h2>
+        <p className="flex-1 basis-64">{t.contact.text}</p>
+        <div className="flex flex-wrap gap-3">
+          <Button asChild size="lg">
+            <a href={site.social.instagram}>{t.contact.follow}</a>
+          </Button>
+          <Button asChild size="lg" variant="outline">
+            <a href={`mailto:${site.email}`}>{t.contact.write}</a>
+          </Button>
+        </div>
+      </section>
+
+      <div className="flex flex-wrap items-center justify-between gap-x-12 gap-y-4 gutter py-7">
+        <img
+          src="/images/logo.webp"
+          alt={site.name}
+          width={420}
+          height={401}
+          loading="lazy"
+          className="h-auto w-34"
+        />
+        <ul className="flex flex-wrap gap-x-7 font-condensed font-bold uppercase">
+          {social.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                className="inline-flex min-h-11 items-center hover:underline"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <ul className="flex flex-wrap gap-x-6 text-[0.9375rem]">
+          {legal.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                className="inline-flex min-h-11 items-center hover:underline"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </footer>
+  )
+}
