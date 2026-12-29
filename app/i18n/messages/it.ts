@@ -31,6 +31,7 @@ export const it = {
     closeMenu: 'Chiudi il menu',
   },
   nav: {
+    home: 'Home',
     identity: 'Identità',
     editions: 'Edizioni',
     lineUp: 'Line-up',
@@ -103,6 +104,8 @@ export const it = {
   lineUp: {
     title: 'La line-up',
     text: 'Gli insegnanti e il programma della 4ª edizione, 24 e 25 ottobre 2026.',
+    classes: 'Le sue lezioni alla 4ª edizione',
+    close: 'Chiudi la scheda',
   },
   identity: {
     title: 'L’identità Akwaba',
@@ -118,6 +121,7 @@ export const it = {
       'Con il patrocinio di Reggio Emilia, Cadelbosco di Sopra e Unione Terra di Mezzo.',
   },
   editions: {
+    photos: 'Il festival in immagini',
     title: 'Le edizioni',
     text: 'Edizione dopo edizione, Akwaba riunisce la comunità afro dance italiana intorno a danza, musica e artigianato.',
     third: 'La 3ª edizione',

@@ -1,6 +1,6 @@
 import { MenuIcon } from 'lucide-react'
 import { useRef, useState, useSyncExternalStore } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 
 import { Button } from '~/components/ui/button'
 import {
@@ -9,12 +9,19 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '~/components/ui/sheet'
+import { pageFromPath, type Page } from '~/i18n/paths'
 import { useI18n } from '~/i18n/use-i18n'
 import { cn } from '~/lib/utils'
 
 import { LanguageSwitcher } from './language-switcher'
+import { useActiveSection } from './use-active-section'
 
 const SCROLLED_AT = 40
+const SECTIONS = ['programme', 'pass', 'info']
+
+/** Trait orange sous le lien de la page ou de la section en cours. */
+const activeBar =
+  "relative after:absolute after:inset-x-0 after:h-1 after:origin-left after:scale-x-0 after:rounded-full after:bg-flame-bright after:transition-transform after:duration-300 after:content-[''] aria-[current]:after:scale-x-100"
 
 function subscribeToScroll(onChange: () => void) {
   window.addEventListener('scroll', onChange, { passive: true })
@@ -36,14 +43,28 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   const closeMenu = () => setMenuOpen(false)
-  const links = [
-    { label: t.nav.identity, to: to('identity') },
-    { label: t.nav.lineUp, to: to('lineUp') },
-    { label: t.nav.programme, to: `${to('lineUp')}#programme` },
-    { label: t.nav.passes, to: `${to('home')}#pass` },
-    { label: t.nav.editions, to: to('editions') },
-    { label: t.nav.info, to: `${to('home')}#info` },
+  const currentPage = pageFromPath(useLocation().pathname)
+  const currentSection = useActiveSection(SECTIONS)
+  const entries: { label: string; page: Page; section?: string }[] = [
+    { label: t.nav.home, page: 'home' },
+    { label: t.nav.identity, page: 'identity' },
+    { label: t.nav.lineUp, page: 'lineUp' },
+    { label: t.nav.programme, page: 'lineUp', section: 'programme' },
+    { label: t.nav.passes, page: 'home', section: 'pass' },
+    { label: t.nav.editions, page: 'editions' },
+    { label: t.nav.info, page: 'home', section: 'info' },
   ]
+  const links = entries.map(({ label, page, section }) => ({
+    label,
+    to: section ? `${to(page)}#${section}` : to(page),
+    // Un seul lien est marqué : la section en cours, sinon la page.
+    current:
+      page === currentPage && section === currentSection
+        ? section
+          ? ('location' as const)
+          : ('page' as const)
+        : undefined,
+  }))
 
   return (
     <header
@@ -97,7 +118,11 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
               <Link
                 to={link.to}
                 viewTransition
-                className="inline-flex min-h-11 items-center decoration-2 underline-offset-6 hover:underline"
+                aria-current={link.current}
+                className={cn(
+                  'inline-flex min-h-11 items-center decoration-2 underline-offset-6 after:bottom-1 hover:underline aria-[current]:no-underline',
+                  activeBar,
+                )}
               >
                 {link.label}
               </Link>
@@ -141,9 +166,18 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
                     <Link
                       to={link.to}
                       onClick={closeMenu}
-                      className="flex min-h-14 items-center hover:underline"
+                      aria-current={link.current}
+                      className="group flex min-h-14 items-center"
                     >
-                      {link.label}
+                      <span
+                        className={cn(
+                          'group-hover:underline group-aria-[current]:no-underline after:-bottom-1',
+                          activeBar,
+                          'group-aria-[current]:after:scale-x-100',
+                        )}
+                      >
+                        {link.label}
+                      </span>
                     </Link>
                   </li>
                 ))}

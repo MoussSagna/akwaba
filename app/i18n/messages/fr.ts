@@ -32,6 +32,7 @@ export const fr: Messages = {
     closeMenu: 'Fermer le menu',
   },
   nav: {
+    home: 'Accueil',
     identity: 'Identité',
     editions: 'Éditions',
     lineUp: 'Line-up',
@@ -103,6 +104,8 @@ export const fr: Messages = {
   lineUp: {
     title: 'Le line-up',
     text: 'Les enseignants et le programme de la 4ᵉ édition, 24 et 25 octobre 2026.',
+    classes: 'Ses cours à la 4ᵉ édition',
+    close: 'Fermer la fiche',
   },
   identity: {
     title: 'L’identité Akwaba',
@@ -118,6 +121,7 @@ export const fr: Messages = {
       'Avec le patronage de Reggio Emilia, de Cadelbosco di Sopra et de l’Unione Terra di Mezzo.',
   },
   editions: {
+    photos: 'Le festival en images',
     title: 'Les éditions',
     text: 'Édition après édition, Akwaba réunit la communauté afro dance d’Italie autour de la danse, de la musique et de l’artisanat.',
     third: 'La 3ᵉ édition',

@@ -2,11 +2,13 @@ import { Button } from '~/components/ui/button'
 import { site } from '~/content/site'
 import { useI18n } from '~/i18n/use-i18n'
 
+import { SocialIcon } from './social-icon'
+
 const social = [
-  { label: 'Instagram', href: site.social.instagram },
-  { label: 'YouTube', href: site.social.youtube },
-  { label: 'Facebook', href: site.social.facebook },
-]
+  { network: 'instagram', label: 'Instagram' },
+  { network: 'youtube', label: 'YouTube' },
+  { network: 'facebook', label: 'Facebook' },
+] as const
 
 export function SiteFooter() {
   const { t } = useI18n()
@@ -54,14 +56,15 @@ export function SiteFooter() {
           loading="lazy"
           className="h-auto w-34"
         />
-        <ul className="flex flex-wrap gap-x-7 font-condensed font-bold uppercase">
-          {social.map((link) => (
-            <li key={link.href}>
+        <ul className="flex gap-3">
+          {social.map(({ network, label }) => (
+            <li key={network}>
               <a
-                href={link.href}
-                className="inline-flex min-h-11 items-center hover:underline"
+                href={site.social[network]}
+                aria-label={label}
+                className="flex size-12 items-center justify-center rounded-full bg-plum text-cream transition-colors hover:bg-flame"
               >
-                {link.label}
+                <SocialIcon network={network} className="size-6" />
               </a>
             </li>
           ))}
