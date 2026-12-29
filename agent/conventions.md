@@ -27,7 +27,8 @@ Les deux doivent passer.
 
 ## Git
 
-- `dev` : la version en cours. Chaque sujet part de `dev` sur sa propre branche et y revient.
-- `prod` : la version en ligne. Elle ne reçoit que `dev`, une fois vérifiée, et jamais de commit direct.
+- `dev` : la version en cours. Chaque sujet part de `dev` sur sa propre branche.
+- `prod` : la version en ligne. Elle ne reçoit que `dev`, une fois vérifiée.
+- Toute fusion passe par une pull request, vers `dev` comme vers `prod`. Jamais de commit ni de fusion directe sur ces deux branches.
 - Des commits courts qui disent ce qui change.
 - Ne jamais envoyer de clé ni de mot de passe : le dépôt est public.
