@@ -5,21 +5,18 @@ import { expect, it } from 'vitest'
 
 import { SiteHeader } from './site-header'
 
-it.each(['Programme', 'English'])(
-  'ferme le menu du téléphone après un clic sur %s',
-  async (name) => {
-    render(
-      <MemoryRouter initialEntries={['/fr']}>
-        <SiteHeader overlay />
-      </MemoryRouter>,
-    )
-    await userEvent.click(screen.getByRole('button', { name: 'Menu' }))
-    const menu = screen.getByRole('dialog', { name: 'Menu' })
-    expect(menu).toBeInTheDocument()
-    await userEvent.click(screen.getByRole('link', { name }))
-    await waitFor(() => expect(menu).not.toBeInTheDocument())
-  },
-)
+it('ferme le menu du téléphone après un clic sur un lien', async () => {
+  render(
+    <MemoryRouter initialEntries={['/fr']}>
+      <SiteHeader overlay />
+    </MemoryRouter>,
+  )
+  await userEvent.click(screen.getByRole('button', { name: 'Menu' }))
+  const menu = screen.getByRole('dialog', { name: 'Menu' })
+  expect(menu).toBeInTheDocument()
+  await userEvent.click(screen.getByRole('link', { name: 'Programme' }))
+  await waitFor(() => expect(menu).not.toBeInTheDocument())
+})
 
 it('prend un fond quand on défile', () => {
   render(

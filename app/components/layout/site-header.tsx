@@ -106,54 +106,52 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
         </ul>
       </nav>
 
-      <div className="hidden items-center gap-5 lg:flex">
+      <div className="flex items-center gap-1 lg:gap-4">
         <LanguageSwitcher />
-        <Button asChild>
+        <Button asChild className="hidden lg:inline-flex">
           <a href="#contact">{t.nav.join}</a>
         </Button>
-      </div>
-
-      <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
-        <SheetTrigger asChild>
-          <Button
-            ref={menuButton}
-            variant="ghost"
-            size="icon"
-            className="lg:hidden"
-            aria-label={t.common.menu}
+        <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
+          <SheetTrigger asChild>
+            <Button
+              ref={menuButton}
+              variant="ghost"
+              size="icon"
+              className="lg:hidden"
+              aria-label={t.common.menu}
+            >
+              <MenuIcon className="size-8" aria-hidden="true" />
+            </Button>
+          </SheetTrigger>
+          <SheetContent
+            closeLabel={t.common.closeMenu}
+            aria-describedby={undefined}
+            onCloseAutoFocus={(event) => {
+              // Sans cela, le retour du focus sur le bouton remonte la page
+              // et annule le défilement vers une ancre.
+              event.preventDefault()
+              menuButton.current?.focus({ preventScroll: true })
+            }}
           >
-            <MenuIcon className="size-8" aria-hidden="true" />
-          </Button>
-        </SheetTrigger>
-        <SheetContent
-          closeLabel={t.common.closeMenu}
-          aria-describedby={undefined}
-          onCloseAutoFocus={(event) => {
-            // Sans cela, le retour du focus sur le bouton remonte la page
-            // et annule le défilement vers une ancre.
-            event.preventDefault()
-            menuButton.current?.focus({ preventScroll: true })
-          }}
-        >
-          <SheetTitle>{t.common.menu}</SheetTitle>
-          <nav aria-label={t.common.mainNav}>
-            <ul className="font-condensed text-3xl font-bold uppercase">
-              {links.map((link) => (
-                <li key={link.to}>
-                  <Link
-                    to={link.to}
-                    onClick={closeMenu}
-                    className="flex min-h-14 items-center hover:underline"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <LanguageSwitcher className="-ml-2" onNavigate={closeMenu} />
-        </SheetContent>
-      </Sheet>
+            <SheetTitle>{t.common.menu}</SheetTitle>
+            <nav aria-label={t.common.mainNav}>
+              <ul className="font-condensed text-3xl font-bold uppercase">
+                {links.map((link) => (
+                  <li key={link.to}>
+                    <Link
+                      to={link.to}
+                      onClick={closeMenu}
+                      className="flex min-h-14 items-center hover:underline"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          </SheetContent>
+        </Sheet>
+      </div>
     </header>
   )
 }
