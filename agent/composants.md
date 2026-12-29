@@ -23,6 +23,8 @@ Un lien qui ressemble à un bouton : `<Button asChild><Link … /></Button>`.
 
 `PageHeader` ouvre toutes les pages sauf l'accueil : titre `h1` et phrase d'introduction.
 
+`SocialIcon` affiche les logos des réseaux, absents de lucide. Pour en ajouter un, copier son tracé depuis [Simple Icons](https://simpleicons.org).
+
 ## Calendrier
 
 `ProgrammeCalendar` lit `content/programme.ts`. Les heures affichées, la hauteur et les colonnes se calculent seules : `placeSlots()` met côte à côte les cours qui se chevauchent.
