@@ -1,10 +1,18 @@
 import { CountUp } from '~/components/motion/count-up'
 import { SectionTitle } from '~/components/section-title'
+import { photos } from '~/content/photos'
 import { teachers } from '~/content/teachers'
 import { useI18n } from '~/i18n/use-i18n'
+import { cn } from '~/lib/utils'
+
+const gallery = [
+  { photo: photos['big-class'], className: 'col-span-2' },
+  { photo: photos.drums, className: '' },
+  { photo: photos.joy, className: '' },
+]
 
 export function Movement() {
-  const { t } = useI18n()
+  const { locale, t } = useI18n()
   const stats = [
     { value: 120, prefix: '+', label: t.movement.participants },
     { value: 400, prefix: '+', label: t.movement.audience },
@@ -38,6 +46,29 @@ export function Movement() {
         </dl>
         <p className="mt-4 text-[0.9375rem]">{t.movement.source}</p>
       </div>
+      <ul
+        data-reveal="list"
+        className="grid grid-cols-2 gap-4 md:grid-cols-4 xl:col-span-full"
+      >
+        {gallery.map(({ photo, className }) => (
+          <li
+            key={photo.src}
+            className={cn(
+              'group h-56 overflow-hidden rounded-lg md:h-80',
+              className,
+            )}
+          >
+            <img
+              src={photo.src}
+              alt={photo.alt[locale]}
+              width={photo.width}
+              height={photo.height}
+              loading="lazy"
+              className="size-full object-cover object-[50%_30%] transition-transform duration-700 ease-out motion-safe:group-hover:scale-105"
+            />
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }

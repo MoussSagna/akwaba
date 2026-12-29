@@ -1,8 +1,9 @@
 import type { MetaFunction } from 'react-router'
 
 import { PageHeader } from '~/components/page-header'
+import { PhotoGrid } from '~/components/photo-grid'
 import { SectionTitle } from '~/components/section-title'
-import { press, thirdEdition } from '~/content/editions'
+import { festivalPhotos, press, thirdEdition } from '~/content/editions'
 import { pageMeta } from '~/i18n/page-meta'
 import { useI18n } from '~/i18n/use-i18n'
 
@@ -28,21 +29,7 @@ export default function Editions() {
             </div>
           ))}
         </dl>
-        <ul
-          data-reveal="list"
-          className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-        >
-          {thirdEdition.photos.map((photo) => (
-            <li key={photo.src}>
-              <img
-                src={photo.src}
-                alt={photo.alt[locale]}
-                loading="lazy"
-                className="aspect-4/3 w-full rounded-lg object-cover"
-              />
-            </li>
-          ))}
-        </ul>
+        <PhotoGrid photos={thirdEdition.photos} />
       </section>
 
       <section
@@ -64,6 +51,13 @@ export default function Editions() {
           ))}
         </ul>
         <p className="mt-6 text-lg">{t.editions.winner}</p>
+      </section>
+
+      <section aria-labelledby="photos-title" className="gutter py-12">
+        <SectionTitle id="photos-title" className="mb-7">
+          {t.editions.photos}
+        </SectionTitle>
+        <PhotoGrid photos={festivalPhotos} />
       </section>
 
       <section aria-labelledby="press-title" className="bg-sand gutter py-12">

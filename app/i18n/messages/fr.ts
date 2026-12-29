@@ -121,6 +121,7 @@ export const fr: Messages = {
       'Avec le patronage de Reggio Emilia, de Cadelbosco di Sopra et de l’Unione Terra di Mezzo.',
   },
   editions: {
+    photos: 'Le festival en images',
     title: 'Les éditions',
     text: 'Édition après édition, Akwaba réunit la communauté afro dance d’Italie autour de la danse, de la musique et de l’artisanat.',
     third: 'La 3ᵉ édition',

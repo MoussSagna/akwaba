@@ -1,12 +1,16 @@
 import type { Localized } from '~/i18n/config'
 
+import { photos, type Photo } from './photos'
+
 export const values: readonly {
   id: string
   name: Localized
   text: Localized
+  photo: Photo
 }[] = [
   {
     id: 'welcome',
+    photo: photos.break,
     name: { it: 'Accoglienza', fr: 'Accueil', en: 'Welcome' },
     text: {
       it: 'Un ambiente aperto e inclusivo, dove ogni persona si sente rispettata e valorizzata.',
@@ -16,6 +20,7 @@ export const values: readonly {
   },
   {
     id: 'integration',
+    photo: photos.duo,
     name: { it: 'Integrazione', fr: 'Intégration', en: 'Integration' },
     text: {
       it: 'L’incontro tra culture diverse, per trasformare le differenze in dialogo e crescita.',
@@ -25,6 +30,7 @@ export const values: readonly {
   },
   {
     id: 'sharing',
+    photo: photos['table-laugh'],
     name: { it: 'Condivisione', fr: 'Partage', en: 'Sharing' },
     text: {
       it: 'Una comunità in cui esperienze, storie e passioni si vivono insieme.',

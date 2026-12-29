@@ -121,6 +121,7 @@ export const it = {
       'Con il patrocinio di Reggio Emilia, Cadelbosco di Sopra e Unione Terra di Mezzo.',
   },
   editions: {
+    photos: 'Il festival in immagini',
     title: 'Le edizioni',
     text: 'Edizione dopo edizione, Akwaba riunisce la comunità afro dance italiana intorno a danza, musica e artigianato.',
     third: 'La 3ª edizione',
