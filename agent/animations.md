@@ -13,6 +13,8 @@ Pas de bibliothèque : tout est en CSS dans `app/animations.css`, avec trois pet
 
 L'en-tête reste fixé en haut. Il se réduit et prend un fond crème après 40 px de défilement.
 
+Dans le menu, un trait orange marque la page en cours. Pendant le défilement, il passe à Pass, Infos ou Programme quand la section est à l'écran (`use-active-section.ts`).
+
 ## Faire apparaître un élément
 
 ```tsx

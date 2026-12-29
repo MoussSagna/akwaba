@@ -31,6 +31,7 @@ export const it = {
     closeMenu: 'Chiudi il menu',
   },
   nav: {
+    home: 'Home',
     identity: 'Identità',
     editions: 'Edizioni',
     lineUp: 'Line-up',
