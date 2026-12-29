@@ -34,6 +34,8 @@ export type Teacher = {
   name: string
   style: Localized
   photo: string
+  /** Nom du compte, sans @. Seulement s'il est publié par le festival. */
+  instagram?: string
 }
 
 /** Enseignants de la 4ᵉ édition, octobre 2026. */
@@ -121,6 +123,7 @@ export const teachers = [
     name: 'Vanessa',
     style: styles.amapiano,
     photo: '/images/teachers/vanessa.jpg',
+    instagram: 'lavanilicious',
   },
 ] as const satisfies readonly Teacher[]
 

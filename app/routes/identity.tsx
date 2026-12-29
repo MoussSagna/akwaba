@@ -3,6 +3,7 @@ import type { MetaFunction } from 'react-router'
 import { PageHeader } from '~/components/page-header'
 import { SectionTitle } from '~/components/section-title'
 import { founders, partners, values } from '~/content/identity'
+import { photos } from '~/content/photos'
 import { pageMeta } from '~/i18n/page-meta'
 import { useI18n } from '~/i18n/use-i18n'
 
@@ -36,6 +37,14 @@ export default function Identity() {
         >
           {values.map((value) => (
             <li key={value.id}>
+              <img
+                src={value.photo.src}
+                alt={value.photo.alt[locale]}
+                width={value.photo.width}
+                height={value.photo.height}
+                loading="lazy"
+                className="mb-5 aspect-3/2 h-auto w-full rounded-lg object-cover object-[50%_35%]"
+              />
               <h3 className="mb-2 font-condensed text-[2.125rem] leading-none font-bold text-flame-bright uppercase">
                 {value.name[locale]}
               </h3>
@@ -68,11 +77,22 @@ export default function Identity() {
 
       <section
         aria-labelledby="partners-title"
-        className="bg-sand gutter py-12"
+        className="grid items-center gap-x-14 gap-y-7 bg-sand gutter py-12 lg:grid-cols-2"
       >
-        <SectionTitle id="partners-title">{t.identity.partners}</SectionTitle>
-        <NameList names={partners} className="sm:grid-cols-2 lg:grid-cols-4" />
-        <p className="mt-5 text-lg">{t.identity.patronage}</p>
+        <img
+          data-reveal
+          src={photos.crafts.src}
+          alt={photos.crafts.alt[locale]}
+          width={photos.crafts.width}
+          height={photos.crafts.height}
+          loading="lazy"
+          className="aspect-3/2 h-auto w-full rounded-lg object-cover max-lg:order-last"
+        />
+        <div>
+          <SectionTitle id="partners-title">{t.identity.partners}</SectionTitle>
+          <NameList names={partners} className="sm:grid-cols-2" />
+          <p className="mt-5 text-lg">{t.identity.patronage}</p>
+        </div>
       </section>
     </>
   )

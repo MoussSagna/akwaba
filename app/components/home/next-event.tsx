@@ -2,6 +2,7 @@ import { CalendarIcon } from 'lucide-react'
 
 import { SectionTitle } from '~/components/section-title'
 import { Button } from '~/components/ui/button'
+import { photos } from '~/content/photos'
 import { useI18n } from '~/i18n/use-i18n'
 
 export function NextEvent() {
@@ -10,8 +11,18 @@ export function NextEvent() {
   return (
     <section
       aria-labelledby="next-event-title"
-      className="relative overflow-hidden bg-plum gutter py-12 text-cream"
+      className="relative overflow-hidden bg-plum gutter py-20 text-cream"
     >
+      <img
+        src={photos['raised-hands'].src}
+        alt=""
+        loading="lazy"
+        className="parallax absolute inset-0 size-full object-cover object-[50%_40%]"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-linear-to-r from-plum from-35% via-plum/85 to-plum/45 max-xl:bg-plum/80"
+      />
       <img
         src="/images/fingerprint-arcs.svg"
         alt=""

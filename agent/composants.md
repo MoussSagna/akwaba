@@ -10,7 +10,7 @@ npx shadcn@latest add dialog
 
 Les composants arrivent dans `app/components/ui/` et nous appartiennent : on les adapte à la charte. Ne pas y mettre de contenu ni de texte. Un texte lu par les lecteurs d'écran passe en propriété, comme `closeLabel` dans `sheet.tsx`.
 
-Déjà présents : `button` (variantes `default`, `secondary`, `outline`, `ghost`), `sheet` (menu du téléphone) et `dropdown-menu` (choix de la langue).
+Déjà présents : `button` (variantes `default`, `secondary`, `outline`, `ghost`), `sheet` (menu du téléphone), `dropdown-menu` (choix de la langue) et `dialog` (fiche d'un enseignant).
 
 Un lien qui ressemble à un bouton : `<Button asChild><Link … /></Button>`.
 
@@ -22,6 +22,8 @@ Un lien qui ressemble à un bouton : `<Button asChild><Link … /></Button>`.
 - Classes conditionnelles avec `cn()`.
 
 `PageHeader` ouvre toutes les pages sauf l'accueil : titre `h1` et phrase d'introduction.
+
+`SocialIcon` affiche les logos des réseaux, absents de lucide. Pour en ajouter un, copier son tracé depuis [Simple Icons](https://simpleicons.org).
 
 ## Calendrier
 

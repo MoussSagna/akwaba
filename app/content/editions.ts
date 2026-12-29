@@ -1,8 +1,10 @@
 import type { Localized } from '~/i18n/config'
 
+import { photos, type Photo } from './photos'
+
 export const thirdEdition: {
   stats: readonly { value: string; label: Localized }[]
-  photos: readonly { src: string; alt: Localized }[]
+  photos: readonly Photo[]
   guests: readonly { name: string; style: Localized }[]
 } = {
   stats: [
@@ -32,38 +34,22 @@ export const thirdEdition: {
     },
   ],
   photos: [
-    {
-      src: '/images/editions/battle.jpg',
-      alt: {
-        it: 'Due danzatori faccia a faccia durante la battle',
-        fr: 'Deux danseurs face à face pendant la battle',
-        en: 'Two dancers face to face during the battle',
-      },
-    },
-    {
-      src: '/images/editions/dinner.jpg',
-      alt: {
-        it: 'Una tavolata alla cena del festival',
-        fr: 'Une tablée au dîner du festival',
-        en: 'A table at the festival dinner',
-      },
-    },
-    {
-      src: '/images/editions/audience.jpg',
-      alt: {
-        it: 'Il pubblico riunito intorno al palco',
-        fr: 'Le public réuni autour de la scène',
-        en: 'The audience gathered around the stage',
-      },
-    },
-    {
-      src: '/images/editions/class.jpg',
-      alt: {
-        it: 'Una lezione di danza davanti agli specchi',
-        fr: 'Un cours de danse devant les miroirs',
-        en: 'A dance class in front of the mirrors',
-      },
-    },
+    photos.battle,
+    photos.dinner,
+    photos.applause,
+    photos.audience,
+    photos.break,
+    photos.teaching,
+    photos.mirrors,
+    photos.motion,
+    photos['food-truck'],
+    photos.friends,
+    photos.pointing,
+    photos.cheering,
+    photos['dinner-room'],
+    photos.smile,
+    photos['table-laugh'],
+    photos.guest,
   ],
   guests: [
     {
@@ -104,6 +90,32 @@ export const thirdEdition: {
     },
   ],
 }
+
+/** Autres photos publiées par le festival, sans édition précisée. */
+export const festivalPhotos: readonly Photo[] = [
+  photos.handstand,
+  photos.show,
+  photos.circle,
+  photos.troupe,
+  photos['big-class'],
+  photos.leap,
+  photos.flag,
+  photos.drums,
+  photos.solo,
+  photos['stage-group'],
+  photos['striped-trousers'],
+  photos['raised-hands'],
+  photos['yellow-hat'],
+  photos.crew,
+  photos.gym,
+  photos.joy,
+  photos.girls,
+  photos.host,
+  photos['class-photo'],
+  photos['orange-lanyard'],
+  photos['yellow-shirt'],
+  photos['white-t-shirt'],
+]
 
 /** Articles en italien, publiés sur le site actuel du festival. */
 export const press: readonly { title: string; url: string; date: Localized }[] =
