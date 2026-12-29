@@ -1,44 +1,53 @@
+import { CheckIcon, GlobeIcon } from 'lucide-react'
 import { Link, useLocation } from 'react-router'
 
+import { Button } from '~/components/ui/button'
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '~/components/ui/dropdown-menu'
 import { localeNames, locales } from '~/i18n/config'
 import { pageFromPath, pathFor } from '~/i18n/paths'
 import { useI18n } from '~/i18n/use-i18n'
-import { cn } from '~/lib/utils'
 
-/** Garde la page courante quand on change de langue. */
-export function LanguageSwitcher({
-  className,
-  onNavigate,
-}: {
-  className?: string
-  onNavigate?: () => void
-}) {
+/** Icône qui ouvre la liste des langues. Garde la page courante. */
+export function LanguageSwitcher() {
   const { locale, t } = useI18n()
   const page = pageFromPath(useLocation().pathname) ?? 'home'
 
   return (
-    <nav
-      aria-label={t.common.language}
-      className={cn(
-        'flex font-condensed text-[1.0625rem] font-bold',
-        className,
-      )}
-    >
-      {locales.map((code) => (
-        <Link
-          key={code}
-          to={pathFor(page, code)}
-          viewTransition
-          onClick={onNavigate}
-          lang={code}
-          hrefLang={code}
-          aria-label={localeNames[code]}
-          aria-current={code === locale ? 'true' : undefined}
-          className="inline-flex min-h-11 min-w-10 items-center justify-center uppercase decoration-3 underline-offset-6 hover:underline aria-[current]:underline"
+    // `modal={false}` : la page reste défilable et ne se décale pas.
+    <DropdownMenu modal={false}>
+      <DropdownMenuTrigger asChild>
+        <Button
+          variant="ghost"
+          size="icon"
+          aria-label={`${t.common.language}: ${localeNames[locale]}`}
         >
-          {code}
-        </Link>
-      ))}
-    </nav>
+          <GlobeIcon className="size-7" aria-hidden="true" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end">
+        {locales.map((code) => (
+          <DropdownMenuItem key={code} asChild>
+            <Link
+              to={pathFor(page, code)}
+              viewTransition
+              lang={code}
+              hrefLang={code}
+              aria-current={code === locale ? 'true' : undefined}
+              className="font-condensed text-lg font-bold"
+            >
+              {localeNames[code]}
+              {code === locale && (
+                <CheckIcon className="size-5" aria-hidden="true" />
+              )}
+            </Link>
+          </DropdownMenuItem>
+        ))}
+      </DropdownMenuContent>
+    </DropdownMenu>
   )
 }

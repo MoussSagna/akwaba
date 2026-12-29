@@ -9,7 +9,7 @@ Italien, français, anglais. L'italien est la langue par défaut.
 | Line-up  | `/line-up`  | `/fr/line-up`  | `/en/line-up`  |
 | Éditions | `/edizioni` | `/fr/editions` | `/en/editions` |
 
-La langue vient toujours de l'adresse. Il n'y a ni cookie ni redirection automatique. Changer de langue garde la page.
+La langue vient toujours de l'adresse. Il n'y a ni cookie ni redirection automatique. Changer de langue garde la page. Le choix se fait avec l'icône globe de l'en-tête, sur ordinateur comme sur téléphone.
 
 ## Où écrire un texte
 
