@@ -33,3 +33,43 @@ it('prend un fond quand on défile', () => {
   fireEvent.scroll(window)
   expect(header).toHaveAttribute('data-scrolled', 'false')
 })
+
+function currentLink() {
+  return screen
+    .getAllByRole('link')
+    .filter((link) => link.hasAttribute('aria-current'))
+    .map((link) => link.textContent)
+}
+
+it.each([
+  ['/fr', 'Accueil'],
+  ['/fr/identite', 'Identité'],
+  ['/fr/line-up', 'Line-up'],
+  ['/fr/editions', 'Éditions'],
+  ['/edizioni/', 'Edizioni'],
+])('marque la page en cours dans le menu : %s', (path, label) => {
+  render(
+    <MemoryRouter initialEntries={[path]}>
+      <SiteHeader overlay={false} />
+    </MemoryRouter>,
+  )
+  expect(currentLink()).toEqual([label])
+})
+
+it('marque la section en cours de lecture à la place de la page', () => {
+  render(
+    <MemoryRouter initialEntries={['/fr/line-up']}>
+      <SiteHeader overlay={false} />
+      <section id="programme" />
+    </MemoryRouter>,
+  )
+  const section = document.getElementById('programme')!
+  const place = (top: number) => {
+    section.getBoundingClientRect = () => new DOMRect(0, top, 100, 900)
+    fireEvent.scroll(window)
+  }
+  place(80)
+  expect(currentLink()).toEqual(['Programme'])
+  place(2000)
+  expect(currentLink()).toEqual(['Line-up'])
+})

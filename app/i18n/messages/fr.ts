@@ -32,6 +32,7 @@ export const fr: Messages = {
     closeMenu: 'Fermer le menu',
   },
   nav: {
+    home: 'Accueil',
     identity: 'Identité',
     editions: 'Éditions',
     lineUp: 'Line-up',
