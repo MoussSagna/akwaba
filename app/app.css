@@ -8,6 +8,7 @@
 :root {
   --cream: #f9f1e7;
   --sand: #f4e5d5;
+  --mist: #e9e0e2;
   --plum: #38132c;
   --plum-line: #6a4159;
   --night: #1f0a19;
@@ -40,6 +41,7 @@
 @theme inline {
   --color-cream: var(--cream);
   --color-sand: var(--sand);
+  --color-mist: var(--mist);
   --color-plum: var(--plum);
   --color-plum-line: var(--plum-line);
   --color-night: var(--night);

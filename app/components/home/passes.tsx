@@ -13,7 +13,7 @@ export function Passes() {
       className="bg-sand gutter py-12"
     >
       <div className="mb-7 grid items-center gap-x-12 gap-y-4 lg:grid-cols-[1fr_2fr]">
-        <SectionTitle id="pass-title" number="03">
+        <SectionTitle id="pass-title" number="05">
           {t.passes.title}
         </SectionTitle>
         <p className="max-w-[34em] text-lg">{t.passes.text}</p>

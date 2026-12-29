@@ -21,8 +21,13 @@ export function SiteFooter() {
       <section
         id="contact"
         aria-labelledby="contact-title"
-        className="flex flex-wrap items-center gap-x-12 gap-y-5 bg-plum gutter py-10 text-cream"
+        className="relative flex flex-wrap items-center gap-x-12 gap-y-5 overflow-hidden bg-plum gutter py-10 text-cream xl:pl-52"
       >
+        <img
+          src="/images/fingerprint-arcs.svg"
+          alt=""
+          className="absolute bottom-0 left-0 hidden w-45 -scale-x-100 xl:block"
+        />
         <h2
           id="contact-title"
           className="font-condensed text-4xl leading-none font-bold uppercase"

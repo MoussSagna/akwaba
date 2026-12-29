@@ -6,16 +6,17 @@ Maquette d'origine : fond crème, prune profond, orange brûlé, titres très gr
 
 Définies dans `app/app.css`. Utiliser les classes Tailwind, jamais un code hexadécimal dans un composant.
 
-| Classe         | Valeur    | Usage                                    |
-| -------------- | --------- | ---------------------------------------- |
-| `cream`        | `#f9f1e7` | Fond de page, texte sur prune            |
-| `sand`         | `#f4e5d5` | Fond de section alternatif               |
-| `plum`         | `#38132c` | Texte, sections sombres                  |
-| `plum-line`    | `#6a4159` | Filets sur fond prune                    |
-| `night`        | `#1f0a19` | Voile sur la vidéo                       |
-| `flame`        | `#cc4310` | Boutons, accents sur fond clair          |
-| `flame-bright` | `#f26a34` | Accents sur fond prune                   |
-| `peach`        | `#ffb089` | Dates et cours débutants, sur fond prune |
+| Classe         | Valeur    | Usage                                       |
+| -------------- | --------- | ------------------------------------------- |
+| `cream`        | `#f9f1e7` | Fond de page, texte sur prune               |
+| `sand`         | `#f4e5d5` | Fond de section alternatif                  |
+| `mist`         | `#e9e0e2` | Fin du dégradé derrière la photo du line-up |
+| `plum`         | `#38132c` | Texte, sections sombres                     |
+| `plum-line`    | `#6a4159` | Filets sur fond prune                       |
+| `night`        | `#1f0a19` | Voile sur la vidéo                          |
+| `flame`        | `#cc4310` | Boutons, accents sur fond clair             |
+| `flame-bright` | `#f26a34` | Accents sur fond prune                      |
+| `peach`        | `#ffb089` | Dates et cours débutants, sur fond prune    |
 
 Les noms attendus par shadcn (`primary`, `background`, `border`…) sont reliés à cette palette dans le même fichier.
 

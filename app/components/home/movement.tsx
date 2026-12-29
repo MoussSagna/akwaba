@@ -13,14 +13,14 @@ export function Movement() {
   return (
     <section
       aria-labelledby="movement-title"
-      className="grid items-center gap-x-12 gap-y-7 gutter py-12 lg:grid-cols-[1.3fr_1fr_1.3fr]"
+      className="grid items-center gap-x-12 gap-y-7 gutter py-12 xl:grid-cols-[1.3fr_1fr_1.3fr]"
     >
       <SectionTitle id="movement-title" number="01">
         {t.movement.title}
       </SectionTitle>
       <p className="max-w-[34em] text-lg">{t.movement.text}</p>
       <div>
-        <dl className="grid grid-cols-3 divide-x divide-input">
+        <dl className="grid max-w-xl grid-cols-3 divide-x divide-input">
           {stats.map((stat) => (
             <div
               key={stat.label}
