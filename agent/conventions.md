@@ -28,6 +28,13 @@ Les deux doivent passer.
 ## Git
 
 - `dev` : la version en cours. Chaque sujet part de `dev` sur sa propre branche.
+- Nom de branche : `type/sujet-court`, en minuscules et avec des tirets.
+  - `feat/` : nouveauté, par exemple `feat/formulaire-newsletter`
+  - `fix/` : correction, par exemple `fix/menu-telephone`
+  - `docs/` : documentation
+  - `refactor/` : code réorganisé, sans effet visible
+  - `test/` : tests seulement
+  - `chore/` : outils, dépendances, réglages
 - `prod` : la version en ligne. Elle ne reçoit que `dev`, une fois vérifiée.
 - Toute fusion passe par une pull request, vers `dev` comme vers `prod`. Jamais de commit ni de fusion directe sur ces deux branches.
 - Des commits courts qui disent ce qui change.
