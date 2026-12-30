@@ -22,6 +22,21 @@ export const fr: Messages = {
       description:
         'Les enseignants et le programme de la 4ᵉ édition, 24 et 25 octobre 2026.',
     },
+    privacy: {
+      title: 'Politique de confidentialité, Akwaba Festival',
+      description:
+        'Comment Akwaba Festival collecte, utilise et conserve les données personnelles, et quels sont vos droits.',
+    },
+    cookies: {
+      title: 'Politique relative aux cookies, Akwaba Festival',
+      description:
+        'Quels cookies le site d’Akwaba Festival utilise, à quoi ils servent et comment les gérer.',
+    },
+    terms: {
+      title: 'Conditions générales, Akwaba Festival',
+      description:
+        'Les conditions de vente des billets d’Akwaba Festival : achat, paiement, remboursement et accès à l’événement.',
+    },
   },
   common: {
     skipToContent: 'Aller au contenu',
@@ -135,6 +150,22 @@ export const fr: Messages = {
     class: 'Cours',
     beginners: 'Débutants',
     party: 'DJ set et battle',
+  },
+  privacy: {
+    title: 'Politique de confidentialité',
+    text: 'Au sens des art. 13 et 14 du règlement (UE) 2016/679 (RGPD)',
+  },
+  cookies: {
+    title: 'Politique relative aux cookies',
+  },
+  terms: {
+    title: 'Conditions générales',
+  },
+  legal: {
+    updated: 'Dernière mise à jour :',
+    contents: 'Sommaire',
+    translation: 'Cette page est une traduction.',
+    original: 'Lire le texte original en italien',
   },
   footer: {
     privacy: 'Confidentialité',

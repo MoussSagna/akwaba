@@ -1,3 +1,5 @@
+import { Link } from 'react-router'
+
 import { Button } from '~/components/ui/button'
 import { site } from '~/content/site'
 import { useI18n } from '~/i18n/use-i18n'
@@ -11,12 +13,12 @@ const social = [
 ] as const
 
 export function SiteFooter() {
-  const { t } = useI18n()
+  const { t, to } = useI18n()
   const legal = [
-    { label: t.footer.privacy, href: site.legal.privacy },
-    { label: t.footer.cookies, href: site.legal.cookies },
-    { label: t.footer.terms, href: site.legal.terms },
-  ]
+    { label: t.footer.privacy, page: 'privacy' },
+    { label: t.footer.cookies, page: 'cookies' },
+    { label: t.footer.terms, page: 'terms' },
+  ] as const
 
   return (
     <footer>
@@ -70,14 +72,15 @@ export function SiteFooter() {
           ))}
         </ul>
         <ul className="flex flex-wrap gap-x-6 text-[0.9375rem]">
-          {legal.map((link) => (
-            <li key={link.href}>
-              <a
-                href={link.href}
+          {legal.map(({ label, page }) => (
+            <li key={page}>
+              <Link
+                to={to(page)}
+                viewTransition
                 className="inline-flex min-h-11 items-center hover:underline"
               >
-                {link.label}
-              </a>
+                {label}
+              </Link>
             </li>
           ))}
         </ul>
