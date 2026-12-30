@@ -8,6 +8,8 @@ const files: Record<Page, string> = {
   identity: 'routes/identity.tsx',
   editions: 'routes/editions.tsx',
   lineUp: 'routes/line-up.tsx',
+  privacy: 'routes/privacy.tsx',
+  cookies: 'routes/cookies.tsx',
 }
 
 export default [

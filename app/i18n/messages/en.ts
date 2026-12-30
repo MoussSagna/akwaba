@@ -22,6 +22,16 @@ export const en: Messages = {
       description:
         'The teachers and programme of the 4th edition, 24 and 25 October 2026.',
     },
+    privacy: {
+      title: 'Privacy Policy, Akwaba Festival',
+      description:
+        'How Akwaba Festival collects, uses and keeps personal data, and what your rights are.',
+    },
+    cookies: {
+      title: 'Cookie Policy, Akwaba Festival',
+      description:
+        'Which cookies the Akwaba Festival website uses, what they are for and how to manage them.',
+    },
   },
   common: {
     skipToContent: 'Skip to content',
@@ -134,6 +144,19 @@ export const en: Messages = {
     class: 'Classes',
     beginners: 'Beginners',
     party: 'DJ set and battle',
+  },
+  privacy: {
+    title: 'Privacy Policy',
+    text: 'Under Arts. 13 and 14 of Regulation (EU) 2016/679 (GDPR)',
+  },
+  cookies: {
+    title: 'Cookie Policy',
+  },
+  legal: {
+    updated: 'Last updated:',
+    contents: 'Contents',
+    translation: 'This page is a translation.',
+    original: 'Read the original text in Italian',
   },
   footer: {
     privacy: 'Privacy',

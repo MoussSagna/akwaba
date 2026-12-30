@@ -33,3 +33,8 @@ export function formatDay(date: string, locale: Locale) {
     date: format({ day: 'numeric', month: 'long' }),
   }
 }
+
+/** « 2026-03-11 » devient « 11 mars 2026 ». */
+export function formatDate(date: string, locale: Locale): string {
+  return `${formatDay(date, locale).date} ${date.slice(0, 4)}`
+}

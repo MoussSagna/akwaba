@@ -1,6 +1,13 @@
 import { defaultLocale, locales, type Locale } from './config'
 
-export const pages = ['home', 'identity', 'lineUp', 'editions'] as const
+export const pages = [
+  'home',
+  'identity',
+  'lineUp',
+  'editions',
+  'privacy',
+  'cookies',
+] as const
 export type Page = (typeof pages)[number]
 
 /** Adresse de chaque page, sans le préfixe de langue. */
@@ -9,6 +16,12 @@ const slugs: Record<Page, Record<Locale, string>> = {
   identity: { it: 'identita', fr: 'identite', en: 'identity' },
   editions: { it: 'edizioni', fr: 'editions', en: 'editions' },
   lineUp: { it: 'line-up', fr: 'line-up', en: 'line-up' },
+  privacy: {
+    it: 'privacy-policy',
+    fr: 'confidentialite',
+    en: 'privacy-policy',
+  },
+  cookies: { it: 'cookie-policy', fr: 'cookies', en: 'cookie-policy' },
 }
 
 export function pathFor(page: Page, locale: Locale): string {

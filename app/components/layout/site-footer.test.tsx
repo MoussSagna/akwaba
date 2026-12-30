@@ -18,3 +18,18 @@ it.each([
   )
   expect(screen.getByRole('link', { name })).toHaveAttribute('href', href)
 })
+
+it.each([
+  ['/', 'Privacy', '/privacy-policy'],
+  ['/fr', 'Confidentialité', '/fr/confidentialite'],
+  ['/en/line-up', 'Privacy', '/en/privacy-policy'],
+  ['/', 'Cookie', '/cookie-policy'],
+  ['/fr', 'Cookies', '/fr/cookies'],
+])('relie depuis %s « %s » à la page du site', (path, name, href) => {
+  render(
+    <MemoryRouter initialEntries={[path]}>
+      <SiteFooter />
+    </MemoryRouter>,
+  )
+  expect(screen.getByRole('link', { name })).toHaveAttribute('href', href)
+})

@@ -27,6 +27,7 @@ app/
     ui/               Composants shadcn
     layout/           En-tête, pied de page, choix de langue
     home/             Sections de l'accueil
+    legal/            Mise en forme des textes juridiques
     motion/           Ouverture, apparition au défilement, chiffres
     programme/        Calendrier du week-end
   content/            Données du festival : enseignants, programme, tarifs, liens

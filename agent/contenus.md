@@ -2,15 +2,16 @@
 
 Tout est dans `app/content/`. Il n'y a pas d'outil d'administration pour l'instant.
 
-| Fichier           | Contenu                                         |
-| ----------------- | ----------------------------------------------- |
-| `teachers.ts`     | Enseignants, style de danse, photo              |
-| `teacher-bios.ts` | Biographies des enseignants                     |
-| `programme.ts`    | Jours et cours du week-end                      |
-| `passes.ts`       | Pass et tarifs à l'unité, en euros              |
-| `identity.ts`     | Valeurs, fondateurs, partenaires                |
-| `editions.ts`     | 3ᵉ édition : chiffres, photos, invités ; presse |
-| `site.ts`         | Email, lieu, réseaux sociaux, pages légales     |
+| Fichier           | Contenu                                           |
+| ----------------- | ------------------------------------------------- |
+| `teachers.ts`     | Enseignants, style de danse, photo                |
+| `teacher-bios.ts` | Biographies des enseignants                       |
+| `programme.ts`    | Jours et cours du week-end                        |
+| `passes.ts`       | Pass et tarifs à l'unité, en euros                |
+| `identity.ts`     | Valeurs, fondateurs, partenaires                  |
+| `editions.ts`     | 3ᵉ édition : chiffres, photos, invités ; presse   |
+| `legal/`          | Confidentialité et cookies, un fichier par langue |
+| `site.ts`         | Email, lieu, réseaux sociaux, pages légales       |
 
 Les données actuelles sont celles de la 4ᵉ édition (24 et 25 octobre 2026), reprises du site https://www.akwabafestival.it/. Les chiffres +120 et +400 de l'accueil concernent la 3ᵉ édition.
 
@@ -41,6 +42,12 @@ Fichier WebP de 1000 px au plus dans `public/images/festival/`, puis une ligne d
 ## Passer à la 5ᵉ édition
 
 Mettre à jour `programme.ts`, `teachers.ts` et `passes.ts`, puis chercher « 2026 », « 4ª » et « 5ª » dans `app/i18n/messages/`.
+
+## Textes juridiques
+
+Dans `legal/privacy/` et `legal/cookies/`, `it.ts` est le texte du festival, repris mot pour mot. Ne pas le réécrire sans son accord. `fr.ts` et `en.ts` en sont la traduction : changer les trois ensemble, et la date dans `index.ts`.
+
+Ces textes décrivent encore les outils de l'ancien site WordPress (WooCommerce, Contact Form 7, Aruba, Site Kit, Complianz…) et un bandeau cookies que ce site n'a pas. Le festival doit les mettre à jour avant que ce site remplace l'ancien.
 
 ## Droits
 
