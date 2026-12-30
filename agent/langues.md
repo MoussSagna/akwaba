@@ -2,12 +2,15 @@
 
 Italien, français, anglais. L'italien est la langue par défaut.
 
-| Page     | Italien     | Français       | Anglais        |
-| -------- | ----------- | -------------- | -------------- |
-| Accueil  | `/`         | `/fr`          | `/en`          |
-| Identité | `/identita` | `/fr/identite` | `/en/identity` |
-| Line-up  | `/line-up`  | `/fr/line-up`  | `/en/line-up`  |
-| Éditions | `/edizioni` | `/fr/editions` | `/en/editions` |
+| Page            | Italien                 | Français              | Anglais                    |
+| --------------- | ----------------------- | --------------------- | -------------------------- |
+| Accueil         | `/`                     | `/fr`                 | `/en`                      |
+| Identité        | `/identita`             | `/fr/identite`        | `/en/identity`             |
+| Line-up         | `/line-up`              | `/fr/line-up`         | `/en/line-up`              |
+| Éditions        | `/edizioni`             | `/fr/editions`        | `/en/editions`             |
+| Confidentialité | `/privacy-policy`       | `/fr/confidentialite` | `/en/privacy-policy`       |
+| Cookies         | `/cookie-policy`        | `/fr/cookies`         | `/en/cookie-policy`        |
+| Conditions      | `/termini-e-condizioni` | `/fr/conditions`      | `/en/terms-and-conditions` |
 
 La langue vient toujours de l'adresse. Il n'y a ni cookie ni redirection automatique. Changer de langue garde la page. Le choix se fait avec l'icône globe de l'en-tête, sur ordinateur comme sur téléphone.
 

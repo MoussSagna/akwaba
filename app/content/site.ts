@@ -7,9 +7,4 @@ export const site = {
     youtube: 'https://www.youtube.com/@AkwabaOfficial',
     facebook: 'https://www.facebook.com/profile.php?id=61581345271188',
   },
-  legal: {
-    privacy: 'https://www.akwabafestival.it/privacy-policy/',
-    cookies: 'https://www.akwabafestival.it/cookie-policy',
-    terms: 'https://www.akwabafestival.it/termini-e-condizioni/',
-  },
 } as const
