@@ -8,6 +8,10 @@ Italien, français, anglais. L'italien est la langue par défaut.
 | Identité        | `/identita`             | `/fr/identite`        | `/en/identity`             |
 | Line-up         | `/line-up`              | `/fr/line-up`         | `/en/line-up`              |
 | Éditions        | `/edizioni`             | `/fr/editions`        | `/en/editions`             |
+| Contact         | `/contatti`             | `/fr/contact`         | `/en/contact`              |
+| Partenaires     | `/partner`              | `/fr/partenaires`     | `/en/partners`             |
+| Revue de presse | `/rassegna-stampa`      | `/fr/revue-de-presse` | `/en/press`                |
+| Avis            | `/feedback`             | `/fr/avis`            | `/en/feedback`             |
 | Confidentialité | `/privacy-policy`       | `/fr/confidentialite` | `/en/privacy-policy`       |
 | Cookies         | `/cookie-policy`        | `/fr/cookies`         | `/en/cookie-policy`        |
 | Conditions      | `/termini-e-condizioni` | `/fr/conditions`      | `/en/terms-and-conditions` |

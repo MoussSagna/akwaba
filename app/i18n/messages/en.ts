@@ -37,6 +37,26 @@ export const en: Messages = {
       description:
         'The terms of sale for Akwaba Festival tickets: purchase, payment, refunds and entry to the event.',
     },
+    contacts: {
+      title: 'Contact and FAQ, Akwaba Festival',
+      description:
+        'Write to Akwaba Festival and find answers to the most common questions about tickets, workshops and partners.',
+    },
+    partners: {
+      title: '2026 partners, Akwaba Festival',
+      description:
+        'Makers, brands and professionals at the 4th edition of Akwaba Festival: BB Style, Neni Lab Crochet, SV Studio and YOSOYO Brand.',
+    },
+    press: {
+      title: 'Press, Akwaba Festival',
+      description:
+        'Articles about Akwaba Festival and the events it takes part in.',
+    },
+    feedback: {
+      title: 'Your feedback, Akwaba Festival',
+      description:
+        'Tell us about your experience at Akwaba Festival and help us improve the next edition.',
+    },
   },
   common: {
     skipToContent: 'Skip to content',
@@ -44,6 +64,7 @@ export const en: Messages = {
     mainNav: 'Main',
     language: 'Language',
     menu: 'Menu',
+    moreNav: 'More pages',
     closeMenu: 'Close menu',
   },
   nav: {
@@ -166,7 +187,71 @@ export const en: Messages = {
     translation: 'This page is a translation.',
     original: 'Read the original text in Italian',
   },
+  form: {
+    name: 'Name',
+    email: 'Email',
+    message: 'Message',
+    optional: 'optional',
+    howItWorks:
+      'The button prepares an email in your mail app: check it, then press send. This site does not store your data.',
+    privacy: 'Privacy policy',
+    prepared:
+      'Your email is ready. If your mail app did not open, copy the text and send it to',
+    copy: 'Copy the text',
+    copied: 'Text copied',
+  },
+  contacts: {
+    title: 'Contact',
+    text: 'Got a question, an idea or a proposal? The Akwaba team is always happy to meet new people, new projects and new energy.',
+    connect: 'Connect with us',
+    connectText:
+      'Follow us on social media to keep up with artists, workshops and all the festival news.',
+    write: 'Write to us',
+    send: 'Prepare the email',
+    subject: 'Message from the Akwaba website',
+    faq: 'Frequently asked questions',
+  },
+  partners: {
+    title: 'The partners',
+    text: 'Akwaba would not be the same without those who support and enrich it. Meet the partners at the 4th edition, 24 and 25 October 2026.',
+    offer:
+      'Clothing and accessories, crafts, photography: they share our passion for West African culture and dance.',
+    contact: 'Contact via the festival',
+    subject: 'Enquiry for',
+    join: 'Become a partner',
+    joinText:
+      'We are always open to new collaborations with artists, brands, associations and cultural organisations that share the festival’s values.',
+    joinLink: 'Suggest a collaboration',
+    all: 'Meet the partners',
+  },
+  press: {
+    title: 'Press',
+    text: 'Akwaba beyond the festival: articles on the projects and events we take part in.',
+    related: 'Read also:',
+  },
+  feedback: {
+    title: 'Your feedback',
+    text: 'Were you at Akwaba? Tell us how it went: your feedback helps us make the festival even better.',
+    formTitle: 'How was it?',
+    rating: 'How would you rate the event overall?',
+    lowest: 'Poor',
+    highest: 'Excellent',
+    liked: 'What did you like most?',
+    likedHint: 'you can choose several',
+    discovery: 'How did you hear about the event?',
+    choose: 'Select…',
+    comeBack: 'Would you come to a future edition?',
+    improve: 'What can we improve?',
+    comments: 'Anything else to add?',
+    commentsHint: 'comments, suggestions, ideas',
+    send: 'Prepare my feedback',
+    subject: 'Feedback on Akwaba Festival',
+  },
   footer: {
+    contacts: 'Contact',
+    partners: 'Partners',
+    press: 'Press',
+    feedback: 'Feedback',
     privacy: 'Privacy',
     cookies: 'Cookies',
     terms: 'Terms',

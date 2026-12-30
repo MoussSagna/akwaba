@@ -1,8 +1,10 @@
-import type { MetaFunction } from 'react-router'
+import { Link, type MetaFunction } from 'react-router'
 
 import { PageHeader } from '~/components/page-header'
 import { SectionTitle } from '~/components/section-title'
-import { founders, partners, values } from '~/content/identity'
+import { Button } from '~/components/ui/button'
+import { founders, values } from '~/content/identity'
+import { partners } from '~/content/partners'
 import { photos } from '~/content/photos'
 import { pageMeta } from '~/i18n/page-meta'
 import { useI18n } from '~/i18n/use-i18n'
@@ -11,7 +13,7 @@ export const meta: MetaFunction = ({ location }) =>
   pageMeta('identity', location.pathname)
 
 export default function Identity() {
-  const { locale, t } = useI18n()
+  const { locale, t, to } = useI18n()
 
   return (
     <>
@@ -90,8 +92,16 @@ export default function Identity() {
         />
         <div>
           <SectionTitle id="partners-title">{t.identity.partners}</SectionTitle>
-          <NameList names={partners} className="sm:grid-cols-2" />
+          <NameList
+            names={partners.map(({ name }) => name)}
+            className="sm:grid-cols-2"
+          />
           <p className="mt-5 text-lg">{t.identity.patronage}</p>
+          <Button asChild size="lg" className="mt-6">
+            <Link to={to('partners')} viewTransition>
+              {t.partners.all}
+            </Link>
+          </Button>
         </div>
       </section>
     </>

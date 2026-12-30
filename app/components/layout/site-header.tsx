@@ -9,7 +9,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from '~/components/ui/sheet'
-import { pageFromPath, type Page } from '~/i18n/paths'
+import { morePages, pageFromPath, type Page } from '~/i18n/paths'
 import { useI18n } from '~/i18n/use-i18n'
 import { cn } from '~/lib/utils'
 
@@ -178,6 +178,20 @@ export function SiteHeader({ overlay }: { overlay: boolean }) {
                       >
                         {link.label}
                       </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <ul className="mt-4 border-t border-plum-line pt-4 font-condensed text-xl font-semibold">
+                {morePages.map((page) => (
+                  <li key={page}>
+                    <Link
+                      to={to(page)}
+                      onClick={closeMenu}
+                      aria-current={page === currentPage ? 'page' : undefined}
+                      className="flex min-h-11 items-center decoration-flame-bright decoration-4 underline-offset-6 hover:underline aria-[current]:underline"
+                    >
+                      {t.footer[page]}
                     </Link>
                   </li>
                 ))}

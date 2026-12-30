@@ -8,8 +8,12 @@ Tout est dans `app/content/`. Il n'y a pas d'outil d'administration pour l'insta
 | `teacher-bios.ts` | Biographies des enseignants                                   |
 | `programme.ts`    | Jours et cours du week-end                                    |
 | `passes.ts`       | Pass et tarifs à l'unité, en euros                            |
-| `identity.ts`     | Valeurs, fondateurs, partenaires                              |
-| `editions.ts`     | 3ᵉ édition : chiffres, photos, invités ; presse               |
+| `identity.ts`     | Valeurs, fondateurs                                           |
+| `partners.ts`     | Partenaires : logo, présentation, photos                      |
+| `press.ts`        | Articles de la revue de presse, en entier                     |
+| `faq.ts`          | Questions fréquentes de la page Contact                       |
+| `feedback.ts`     | Réponses proposées dans la page Avis                          |
+| `editions.ts`     | 3ᵉ édition : chiffres, photos, invités                        |
 | `legal/`          | Confidentialité, cookies et conditions, un fichier par langue |
 | `site.ts`         | Email, lieu, réseaux sociaux                                  |
 
@@ -39,9 +43,13 @@ Photo dans `public/images/teachers/`, au format 4:5, moins de 150 Ko, puis une l
 
 Fichier WebP de 1000 px au plus dans `public/images/festival/`, puis une ligne dans `photos.ts` avec sa description en trois langues. L'utiliser ensuite dans une page, dans `PhotoGrid` (mur de photos) ou dans `PhotoBand` (bande qui avance avec le défilement). La galerie de la 3ᵉ édition ne contient que des photos publiées sous cette édition.
 
+## Formulaires
+
+Les pages Contact et Avis n'ont pas de serveur. `MailForm` prépare un email à l'adresse de `site.ts`, que le visiteur envoie depuis sa messagerie. Pour recevoir les réponses sans passer par sa messagerie, il faudra un service d'envoi : remplacer alors `submit` dans `mail-form.tsx` et ajouter le consentement à la politique de confidentialité.
+
 ## Passer à la 5ᵉ édition
 
-Mettre à jour `programme.ts`, `teachers.ts` et `passes.ts`, puis chercher « 2026 », « 4ª » et « 5ª » dans `app/i18n/messages/`.
+Mettre à jour `programme.ts`, `teachers.ts`, `passes.ts`, `partners.ts` et `faq.ts`, puis chercher « 2026 », « 4ª » et « 5ª » dans `app/i18n/messages/`.
 
 ## Textes juridiques
 
