@@ -2,7 +2,9 @@ import { Link } from 'react-router'
 
 import { Button } from '~/components/ui/button'
 import { site } from '~/content/site'
+import { morePages } from '~/i18n/paths'
 import { useI18n } from '~/i18n/use-i18n'
+import { cn } from '~/lib/utils'
 
 import { SocialIcon } from './social-icon'
 
@@ -19,6 +21,8 @@ export function SiteFooter() {
     { label: t.footer.cookies, page: 'cookies' },
     { label: t.footer.terms, page: 'terms' },
   ] as const
+
+  const more = morePages.map((page) => ({ label: t.footer[page], page }))
 
   return (
     <footer>
@@ -71,19 +75,26 @@ export function SiteFooter() {
             </li>
           ))}
         </ul>
-        <ul className="flex flex-wrap gap-x-6 text-[0.9375rem]">
-          {legal.map(({ label, page }) => (
-            <li key={page}>
-              <Link
-                to={to(page)}
-                viewTransition
-                className="inline-flex min-h-11 items-center hover:underline"
-              >
-                {label}
-              </Link>
-            </li>
+        <nav aria-label={t.common.moreNav}>
+          {[
+            { id: 'more', links: more, className: 'text-lg font-bold' },
+            { id: 'legal', links: legal, className: 'text-[0.9375rem]' },
+          ].map(({ id, links, className }) => (
+            <ul key={id} className={cn('flex flex-wrap gap-x-6', className)}>
+              {links.map(({ label, page }) => (
+                <li key={page}>
+                  <Link
+                    to={to(page)}
+                    viewTransition
+                    className="inline-flex min-h-11 items-center hover:underline"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           ))}
-        </ul>
+        </nav>
       </div>
     </footer>
   )

@@ -27,6 +27,7 @@ app/
     ui/               Composants shadcn
     layout/           En-tête, pied de page, choix de langue
     home/             Sections de l'accueil
+    form/             Champs et formulaires envoyés par email
     legal/            Mise en forme des textes juridiques
     motion/           Ouverture, apparition au défilement, chiffres
     programme/        Calendrier du week-end
@@ -48,7 +49,7 @@ L'alias `~/` pointe vers `app/`.
 1. Ajouter la page dans `pages` et ses adresses dans `slugs`, dans `app/i18n/paths.ts`.
 2. Créer le fichier dans `app/routes/` et l'indiquer dans `files`, dans `app/routes.ts`.
 3. Ajouter son titre et sa description dans `meta`, dans les trois fichiers de `app/i18n/messages/`.
-4. Ajouter le lien dans `site-header.tsx` si la page va dans le menu.
+4. Ajouter le lien dans `site-header.tsx` si la page va dans le menu, ou dans `morePages` (`paths.ts`) si elle va dans le pied de page et le menu du téléphone.
 
 La page est alors générée dans les trois langues.
 

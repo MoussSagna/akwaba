@@ -116,28 +116,3 @@ export const festivalPhotos: readonly Photo[] = [
   photos['yellow-shirt'],
   photos['white-t-shirt'],
 ]
-
-/** Articles en italien, publiés sur le site actuel du festival. */
-export const press: readonly { title: string; url: string; date: Localized }[] =
-  [
-    {
-      title:
-        'AKWABA Festival guida la parata urbana di Out of Control per le strade di Modena',
-      url: 'https://www.akwabafestival.it/rassegna-stampa/akwaba-festival-guida-la-parata-urbana-di-out-of-control-per-le-strade-di-modena/',
-      date: {
-        it: 'Evento del 19 settembre 2026',
-        fr: 'Événement du 19 septembre 2026',
-        en: 'Event on 19 September 2026',
-      },
-    },
-    {
-      title:
-        'Out of Control: la mostra di KINACT a Studio Tape per il festivalfilosofia 2026',
-      url: 'https://www.akwabafestival.it/rassegna-stampa/out-of-control-la-mostra-di-kinact-a-studio-tape-per-il-festivalfilosofia-2026/',
-      date: {
-        it: 'Evento dal 18 al 20 settembre 2026',
-        fr: 'Événement du 18 au 20 septembre 2026',
-        en: 'Event from 18 to 20 September 2026',
-      },
-    },
-  ]

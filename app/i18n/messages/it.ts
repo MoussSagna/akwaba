@@ -36,6 +36,26 @@ export const it = {
       description:
         'Le condizioni di vendita dei biglietti di Akwaba Festival: acquisto, pagamento, rimborsi e accesso all’evento.',
     },
+    contacts: {
+      title: 'Contatti e domande frequenti, Akwaba Festival',
+      description:
+        'Scrivi ad Akwaba Festival e trova le risposte alle domande più comuni su biglietti, workshop e partner.',
+    },
+    partners: {
+      title: 'I partner 2026, Akwaba Festival',
+      description:
+        'Artigiani, brand e professionisti presenti alla 4ª edizione di Akwaba Festival: BB Style, Neni Lab Crochet, SV Studio e YOSOYO Brand.',
+    },
+    press: {
+      title: 'Rassegna stampa, Akwaba Festival',
+      description:
+        'Gli articoli su Akwaba Festival e sugli eventi a cui partecipa.',
+    },
+    feedback: {
+      title: 'Il tuo feedback, Akwaba Festival',
+      description:
+        'Racconta la tua esperienza ad Akwaba Festival e aiutaci a migliorare la prossima edizione.',
+    },
   },
   common: {
     skipToContent: 'Vai al contenuto',
@@ -43,6 +63,7 @@ export const it = {
     mainNav: 'Principale',
     language: 'Lingua',
     menu: 'Menu',
+    moreNav: 'Altre pagine',
     closeMenu: 'Chiudi il menu',
   },
   nav: {
@@ -167,7 +188,71 @@ export const it = {
     translation: 'Questa pagina è una traduzione.',
     original: 'Leggi il testo originale in italiano',
   },
+  form: {
+    name: 'Nome',
+    email: 'Email',
+    message: 'Messaggio',
+    optional: 'facoltativo',
+    howItWorks:
+      'Il pulsante prepara un’email nella tua app di posta: controlla e premi invia. Il sito non conserva i tuoi dati.',
+    privacy: 'Informativa privacy',
+    prepared:
+      'La tua email è pronta. Se l’app di posta non si è aperta, copia il testo e invialo a',
+    copy: 'Copia il testo',
+    copied: 'Testo copiato',
+  },
+  contacts: {
+    title: 'Contatti',
+    text: 'Hai una domanda, un’idea o una proposta? Il team Akwaba è sempre felice di incontrare nuove persone, nuovi progetti e nuove energie.',
+    connect: 'Connettiti con noi',
+    connectText:
+      'Seguici sui social per rimanere aggiornato su artisti, workshop e tutte le novità del festival.',
+    write: 'Scrivici',
+    send: 'Prepara l’email',
+    subject: 'Messaggio dal sito Akwaba',
+    faq: 'Domande frequenti',
+  },
+  partners: {
+    title: 'I partner',
+    text: 'Akwaba non sarebbe lo stesso senza chi lo accompagna e lo arricchisce. Ecco i partner presenti alla 4ª edizione, il 24 e 25 ottobre 2026.',
+    offer:
+      'Abbigliamento e accessori, artigianato, fotografia: realtà che condividono con noi la passione per la cultura e la danza dell’Africa occidentale.',
+    contact: 'Contatta tramite il festival',
+    subject: 'Richiesta per',
+    join: 'Diventa partner',
+    joinText:
+      'Siamo sempre aperti a nuove collaborazioni con artisti, brand, associazioni e realtà culturali che condividono i valori del festival.',
+    joinLink: 'Proponi una collaborazione',
+    all: 'Scopri i partner',
+  },
+  press: {
+    title: 'Rassegna stampa',
+    text: 'Akwaba fuori dal festival: gli articoli sui progetti e gli eventi a cui partecipiamo.',
+    related: 'Leggi anche:',
+  },
+  feedback: {
+    title: 'Il tuo feedback',
+    text: 'Eri ad Akwaba? Raccontaci com’è andata: il tuo parere ci aiuta a rendere il festival ancora più bello.',
+    formTitle: 'Com’è andata?',
+    rating: 'Come valuti l’evento nel complesso?',
+    lowest: 'Insufficiente',
+    highest: 'Eccellente',
+    liked: 'Cosa ti è piaciuto di più?',
+    likedHint: 'puoi scegliere più opzioni',
+    discovery: 'Come hai conosciuto l’evento?',
+    choose: 'Seleziona…',
+    comeBack: 'Parteciperesti a una prossima edizione?',
+    improve: 'Cosa possiamo migliorare?',
+    comments: 'Vuoi aggiungere altro?',
+    commentsHint: 'commenti, suggerimenti, idee',
+    send: 'Prepara il feedback',
+    subject: 'Feedback su Akwaba Festival',
+  },
   footer: {
+    contacts: 'Contatti',
+    partners: 'Partner',
+    press: 'Rassegna stampa',
+    feedback: 'Feedback',
     privacy: 'Privacy',
     cookies: 'Cookie',
     terms: 'Termini',

@@ -27,6 +27,10 @@ it.each([
   ['/fr', 'Cookies', '/fr/cookies'],
   ['/', 'Termini', '/termini-e-condizioni'],
   ['/fr', 'Conditions', '/fr/conditions'],
+  ['/', 'Contatti', '/contatti'],
+  ['/fr', 'Partenaires', '/fr/partenaires'],
+  ['/en', 'Press', '/en/press'],
+  ['/fr', 'Votre avis', '/fr/avis'],
 ])('relie depuis %s « %s » à la page du site', (path, name, href) => {
   render(
     <MemoryRouter initialEntries={[path]}>

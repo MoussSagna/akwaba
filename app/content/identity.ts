@@ -41,11 +41,3 @@ export const values: readonly {
 ]
 
 export const founders = ['N’Guessan Ettien', 'Asukani Bondo Symphorien']
-
-/** Partenaires de la 4ᵉ édition, octobre 2026. */
-export const partners = [
-  'BB Style',
-  'Neni Lab Crochet',
-  'SV Studio',
-  'YOSOYO Brand',
-]

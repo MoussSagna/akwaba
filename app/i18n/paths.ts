@@ -5,11 +5,18 @@ export const pages = [
   'identity',
   'lineUp',
   'editions',
+  'contacts',
+  'partners',
+  'press',
+  'feedback',
   'privacy',
   'cookies',
   'terms',
 ] as const
 export type Page = (typeof pages)[number]
+
+/** Pages absentes du menu principal : pied de page et menu du téléphone. */
+export const morePages = ['contacts', 'partners', 'press', 'feedback'] as const
 
 /** Adresse de chaque page, sans le préfixe de langue. */
 const slugs: Record<Page, Record<Locale, string>> = {
@@ -17,6 +24,10 @@ const slugs: Record<Page, Record<Locale, string>> = {
   identity: { it: 'identita', fr: 'identite', en: 'identity' },
   editions: { it: 'edizioni', fr: 'editions', en: 'editions' },
   lineUp: { it: 'line-up', fr: 'line-up', en: 'line-up' },
+  contacts: { it: 'contatti', fr: 'contact', en: 'contact' },
+  partners: { it: 'partner', fr: 'partenaires', en: 'partners' },
+  press: { it: 'rassegna-stampa', fr: 'revue-de-presse', en: 'press' },
+  feedback: { it: 'feedback', fr: 'avis', en: 'feedback' },
   privacy: {
     it: 'privacy-policy',
     fr: 'confidentialite',

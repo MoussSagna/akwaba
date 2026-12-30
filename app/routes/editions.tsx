@@ -1,9 +1,10 @@
-import type { MetaFunction } from 'react-router'
+import { Link, type MetaFunction } from 'react-router'
 
 import { PageHeader } from '~/components/page-header'
 import { PhotoGrid } from '~/components/photo-grid'
 import { SectionTitle } from '~/components/section-title'
-import { festivalPhotos, press, thirdEdition } from '~/content/editions'
+import { festivalPhotos, thirdEdition } from '~/content/editions'
+import { press } from '~/content/press'
 import { pageMeta } from '~/i18n/page-meta'
 import { useI18n } from '~/i18n/use-i18n'
 
@@ -11,7 +12,7 @@ export const meta: MetaFunction = ({ location }) =>
   pageMeta('editions', location.pathname)
 
 export default function Editions() {
-  const { locale, t } = useI18n()
+  const { locale, t, to } = useI18n()
 
   return (
     <>
@@ -64,14 +65,13 @@ export default function Editions() {
         <SectionTitle id="press-title">{t.editions.press}</SectionTitle>
         <ul data-reveal="list" className="mt-6">
           {press.map((article) => (
-            <li key={article.url} className="border-t-2 border-plum py-4">
-              <a
-                href={article.url}
-                lang="it"
+            <li key={article.id} className="border-t-2 border-plum py-4">
+              <Link
+                to={`${to('press')}#${article.id}`}
                 className="text-xl leading-snug font-bold underline"
               >
-                {article.title}
-              </a>
+                {article.title[locale]}
+              </Link>
               <p className="mt-1">{article.date[locale]}</p>
             </li>
           ))}
