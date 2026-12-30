@@ -1,6 +1,12 @@
 import type { LegalBlock } from '~/content/legal/types'
 
-const LINK = /([\w.-]+@[\w-]+(?:\.[a-z]+)+|www\.[\w-]+(?:\.[a-z]+)+)/
+const LINK =
+  /([\w.-]+@[\w-]+(?:\.[a-z]+)+|https:\/\/[\w./-]+\w|www\.[\w-]+(?:\.[a-z]+)+)/
+
+function hrefFor(address: string): string {
+  if (address.includes('@')) return `mailto:${address}`
+  return address.startsWith('https://') ? address : `https://${address}`
+}
 
 /** Texte dont les adresses web et email sont cliquables. */
 function Linkified({ children }: { children: string }) {
@@ -11,7 +17,7 @@ function Linkified({ children }: { children: string }) {
     ) : (
       <a
         key={index}
-        href={part.includes('@') ? `mailto:${part}` : `https://${part}`}
+        href={hrefFor(part)}
         className="font-bold underline underline-offset-4 hover:decoration-2"
       >
         {part}

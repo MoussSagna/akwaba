@@ -7,7 +7,4 @@ export const site = {
     youtube: 'https://www.youtube.com/@AkwabaOfficial',
     facebook: 'https://www.facebook.com/profile.php?id=61581345271188',
   },
-  legal: {
-    terms: 'https://www.akwabafestival.it/termini-e-condizioni/',
-  },
 } as const

@@ -31,6 +31,11 @@ export const it = {
       description:
         'Quali cookie utilizza il sito di Akwaba Festival, a cosa servono e come gestirli.',
     },
+    terms: {
+      title: 'Termini e condizioni, Akwaba Festival',
+      description:
+        'Le condizioni di vendita dei biglietti di Akwaba Festival: acquisto, pagamento, rimborsi e accesso all’evento.',
+    },
   },
   common: {
     skipToContent: 'Vai al contenuto',
@@ -152,6 +157,9 @@ export const it = {
   },
   cookies: {
     title: 'Cookie Policy',
+  },
+  terms: {
+    title: 'Termini e condizioni',
   },
   legal: {
     updated: 'Ultimo aggiornamento:',

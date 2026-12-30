@@ -7,6 +7,7 @@ export const pages = [
   'editions',
   'privacy',
   'cookies',
+  'terms',
 ] as const
 export type Page = (typeof pages)[number]
 
@@ -22,6 +23,11 @@ const slugs: Record<Page, Record<Locale, string>> = {
     en: 'privacy-policy',
   },
   cookies: { it: 'cookie-policy', fr: 'cookies', en: 'cookie-policy' },
+  terms: {
+    it: 'termini-e-condizioni',
+    fr: 'conditions',
+    en: 'terms-and-conditions',
+  },
 }
 
 export function pathFor(page: Page, locale: Locale): string {

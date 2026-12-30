@@ -32,6 +32,11 @@ export const en: Messages = {
       description:
         'Which cookies the Akwaba Festival website uses, what they are for and how to manage them.',
     },
+    terms: {
+      title: 'Terms and conditions, Akwaba Festival',
+      description:
+        'The terms of sale for Akwaba Festival tickets: purchase, payment, refunds and entry to the event.',
+    },
   },
   common: {
     skipToContent: 'Skip to content',
@@ -151,6 +156,9 @@ export const en: Messages = {
   },
   cookies: {
     title: 'Cookie Policy',
+  },
+  terms: {
+    title: 'Terms and conditions',
   },
   legal: {
     updated: 'Last updated:',

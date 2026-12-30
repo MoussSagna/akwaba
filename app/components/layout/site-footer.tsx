@@ -17,6 +17,7 @@ export function SiteFooter() {
   const legal = [
     { label: t.footer.privacy, page: 'privacy' },
     { label: t.footer.cookies, page: 'cookies' },
+    { label: t.footer.terms, page: 'terms' },
   ] as const
 
   return (
@@ -82,14 +83,6 @@ export function SiteFooter() {
               </Link>
             </li>
           ))}
-          <li>
-            <a
-              href={site.legal.terms}
-              className="inline-flex min-h-11 items-center hover:underline"
-            >
-              {t.footer.terms}
-            </a>
-          </li>
         </ul>
       </div>
     </footer>
